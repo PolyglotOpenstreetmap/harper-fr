@@ -1,0 +1,11 @@
+expr main [(plus pire), (plus pires)]
+
+let message "`Pire` is a comparative already."
+let messageFr "`Pire` est déjà un comparatif."
+let description "Shortens `plus pire` to `pire`."
+let descriptionFr "Remplace `plus pire` par `pire`."
+let kind "Redundancy"
+let becomes "pire"
+
+test "C'est plus pire qu'avant." "C'est pire qu'avant."
+allows "C'est pire qu'avant."

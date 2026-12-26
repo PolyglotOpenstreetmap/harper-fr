@@ -1,0 +1,12 @@
+expr main [(quelque soient), (quelques soient), (quelques soit)]
+
+let message "Before `être` in the subjunctive write `quels que`, which agrees with the subject."
+let messageFr "Devant `soient`, on écrit `quels que` en deux mots, accordé avec le sujet."
+let description "Corrects `quelques soient` to `quels que soient`."
+let descriptionFr "Corrige `quelques soient` en `quels que soient`."
+let kind "Eggcorn"
+let becomes ["quels que soient", "quelles que soient"]
+
+test "Quelques soient les raisons, il part." "Quels que soient les raisons, il part."
+allows "Quels que soient les choix, il part."
+allows "Quelques amis soient loués."

@@ -1,0 +1,77 @@
+harper-fr — French for Harper
+=============================
+
+This repository combines three licences, file by file.
+
+
+Dictionary data — Mozilla Public License 2.0
+--------------------------------------------
+
+    data/dictionary.dict
+    data/annotations.json
+    data/elision.tsv
+    data/keepcase.txt
+    data/nosuggest.txt
+
+These files are GENERATED from the French spelling dictionary "Classique",
+version 7.7, by Olivier R. and contributors, of the Grammalecte (formerly
+Dicollecte) project <https://grammalecte.net/>, as distributed in
+LibreOffice/dictionaries <https://github.com/LibreOffice/dictionaries>
+(fr_FR/dictionaries/fr.aff and fr.dic).
+
+Main contributors named by its authors: Jean-Luc T., Sylvain P., Laurent Dubois,
+Dominique Pellé, Pierre Poisson, Pierre-Yves, Pierre Choffardet, Leywen, Romain
+Muller and Serge Bibauw (RENOUVO), Chantal Contant, Benoît Sagot, Philipp
+Burgess.
+
+The source is under the Mozilla Public License, version 2.0, and the generated
+files stay under it. This Source Code Form is subject to the terms of the MPL
+2.0; a copy is in LICENSE-MPL-2.0 and at <https://mozilla.org/MPL/2.0/>. The
+source form of the data in a built module is this repository: the files above
+and the scripts that make them.
+
+The dictionary is the work of the Grammalecte project. This repository
+translates it into files the plugin can read. Its authors have not reviewed or
+endorsed the result.
+
+
+Frequency classes — Creative Commons Attribution-ShareAlike 4.0
+---------------------------------------------------------------
+
+    data/frequency/classes.tsv
+
+This file assigns word forms one of three frequency classes, used to put common
+words first among spelling suggestions. The classes are derived from the French
+OpenSubtitles frequency list of hermitdave/FrequencyWords
+<https://github.com/hermitdave/FrequencyWords> (content/2018/fr/fr_full.txt),
+whose content is licensed under CC BY-SA 4.0
+<https://creativecommons.org/licenses/by-sa/4.0/>. The counts were reduced to
+rank classes and only forms of the dictionary above were kept. See
+data/frequency/README.md. Full text: LICENSE-CC-BY-SA-4.0
+
+
+Code — Apache License 2.0
+-------------------------
+
+    scripts/, Makefile, plugin/, .github/, docs/
+
+Full text: LICENSE-APACHE-2.0
+
+Parts of it come from other projects under the same licence:
+
+  - sk-spell/harper-sk <https://github.com/sk-spell/harper-sk>, copyright 2026
+    Branislav Klocok: scripts/expand.py, and the structure and much of the code
+    of the other scripts, the Makefile, the workflows and the plugin. Changed
+    for French.
+  - Dronakurl/harper-german <https://github.com/Dronakurl/harper-german>:
+    plugin/src/spell/compact_dict.rs and plugin/src/wasm_support.rs (by way of
+    harper-sk).
+
+
+The built module
+----------------
+
+harper-fr.wasm contains the dictionary data and the frequency classes, so every
+copy of it, and every package that carries it, contains material under all three
+licences. Pass this notice and the licence texts on with it. The releases have
+them next to the module.

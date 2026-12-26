@@ -1,0 +1,12 @@
+expr main (quelque soit)
+
+let message "Before `être` in the subjunctive write `quel que`, which agrees with the subject."
+let messageFr "Devant `soit`, on écrit `quel que` en deux mots, accordé avec le sujet."
+let description "Corrects `quelque soit` to `quel que soit`."
+let descriptionFr "Corrige `quelque soit` en `quel que soit`."
+let kind "Eggcorn"
+let becomes ["quel que soit", "quelle que soit"]
+
+test "Quelque soit le prix, il achète." "Quel que soit le prix, il achète."
+allows "Quel que soit le prix, il achète."
+allows "Quelque chose soit dit en passant."

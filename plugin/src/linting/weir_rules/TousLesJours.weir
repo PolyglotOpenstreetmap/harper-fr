@@ -1,0 +1,12 @@
+expr main <(tout les [jours, deux, trois, ans, mois, matins, soirs, gens, enfants, autres, hommes]), (tout)>
+
+let message "Before a plural noun write `tous`."
+let messageFr "Devant un nom au pluriel, on écrit `tous`."
+let description "Corrects `tout les jours` to `tous les jours`."
+let descriptionFr "Corrige `tout les jours` en `tous les jours`."
+let kind "Agreement"
+let becomes "tous"
+
+test "Il court tout les jours." "Il court tous les jours."
+allows "Il court tous les jours."
+allows "Tout les oppose."

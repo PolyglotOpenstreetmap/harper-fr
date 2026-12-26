@@ -1,0 +1,12 @@
+expr main (au jour d'aujourd'hui)
+
+let message "`Aujourd'hui` already means `on this day`."
+let messageFr "Pléonasme : `aujourd'hui` suffit."
+let description "Shortens `au jour d'aujourd'hui`."
+let descriptionFr "Remplace `au jour d'aujourd'hui` par `aujourd'hui`."
+let kind "Redundancy"
+let becomes ["aujourd'hui", "à ce jour"]
+
+test "Au jour d'aujourd'hui, tout va bien." "Aujourd'hui, tout va bien."
+allows "Aujourd'hui, tout va bien."
+allows "Au jour dit, il est venu."

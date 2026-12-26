@@ -1,0 +1,13 @@
+expr main <(, voir même), (voir même)>
+
+let message "`Voire` (`even`) has an e."
+let messageFr "L'adverbe s'écrit `voire`, avec un e."
+let description "Corrects `voir même` after a comma to `voire même`."
+let descriptionFr "Corrige `voir même`, après une virgule, en `voire même`."
+let kind "Eggcorn"
+let becomes ["voire même", "voire"]
+
+test "Il est bon, voir même excellent." "Il est bon, voire même excellent."
+allows "Il est bon, voire excellent."
+allows "On peut voir même de loin."
+let scope "Sentence"

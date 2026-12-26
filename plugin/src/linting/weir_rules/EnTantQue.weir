@@ -1,0 +1,12 @@
+expr main <(en temps que), (temps)>
+
+let message "The expression is `en tant que`."
+let messageFr "L'expression est `en tant que`."
+let description "Corrects `en temps que` to `en tant que`."
+let descriptionFr "Corrige `en temps que` en `en tant que`."
+let kind "Eggcorn"
+let becomes "tant"
+
+test "Il parle en temps que maire." "Il parle en tant que maire."
+allows "Il parle en tant que maire."
+allows "Il est arrivé en temps utile."

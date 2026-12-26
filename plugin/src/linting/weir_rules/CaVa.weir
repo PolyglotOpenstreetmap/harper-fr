@@ -1,0 +1,12 @@
+expr main (sa va)
+
+let message "`Sa` is a possessive. The pronoun is `ça`."
+let messageFr "`Sa` est un possessif ; le pronom est `ça`."
+let description "Corrects `sa va` to `ça va`."
+let descriptionFr "Corrige `sa va` en `ça va`."
+let kind "WordChoice"
+let becomes "ça va"
+
+test "Comment sa va ?" "Comment ça va ?"
+allows "Comment ça va ?"
+allows "Sa valise est prête."

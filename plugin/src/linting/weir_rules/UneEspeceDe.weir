@@ -1,0 +1,11 @@
+expr main <([un, cet] espèce de), ([un, cet])>
+
+let message "`Espèce` is feminine: `une espèce de`."
+let messageFr "`Espèce` est féminin : `une espèce de`."
+let description "Corrects `un espèce de` to `une espèce de`."
+let descriptionFr "Corrige `un espèce de` en `une espèce de`."
+let kind "Agreement"
+let becomes ["une", "cette"]
+
+test "C'est un espèce de chien." "C'est une espèce de chien."
+allows "C'est une espèce de chien."

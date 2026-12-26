@@ -1,0 +1,12 @@
+expr main [(soit disant), (soit-disant), (soi disant)]
+
+let message "The word is `soi-disant`."
+let messageFr "Le mot s'écrit `soi-disant`."
+let description "Corrects `soit disant` to `soi-disant`."
+let descriptionFr "Corrige `soit disant` en `soi-disant`."
+let kind "Eggcorn"
+let becomes "soi-disant"
+
+test "Il est soit disant malade." "Il est soi-disant malade."
+test "Un soit-disant expert." "Un soi-disant expert."
+allows "Un soi-disant expert."

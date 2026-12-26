@@ -1,0 +1,13 @@
+expr main <([ai, as, a, ont, avons, avez, avait, avaient, j'ai, n'a, n'ai, n'ont] [était, étais, étaient, étés]), ([était, étais, étaient, étés])>
+
+let message "The participle of `être` is `été`."
+let messageFr "Le participe passé de `être` est `été`."
+let description "Corrects `a était` to `a été`."
+let descriptionFr "Corrige `a était` en `a été`."
+let kind "WordChoice"
+let becomes "été"
+
+test "Il a était malade." "Il a été malade."
+test "J'ai étais surpris." "J'ai été surpris."
+allows "Il a été malade."
+allows "Il était malade."

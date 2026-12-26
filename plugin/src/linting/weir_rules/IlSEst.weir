@@ -1,0 +1,12 @@
+expr main <([il, on] c'est), (c'est)>
+
+let message "The reflexive pronoun is `s'`: `il s'est`."
+let messageFr "Verbe pronominal : `il s'est`, avec un s."
+let description "Corrects `il c'est trompé` to `il s'est trompé`."
+let descriptionFr "Corrige `il c'est trompé` en `il s'est trompé`."
+let kind "WordChoice"
+let becomes "s'est"
+
+test "Il c'est trompé." "Il s'est trompé."
+allows "Il s'est trompé."
+allows "Lui, c'est un ami."

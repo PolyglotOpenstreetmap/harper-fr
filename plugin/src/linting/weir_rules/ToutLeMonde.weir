@@ -1,0 +1,12 @@
+expr main <(tous le monde), (tous)>
+
+let message "The expression is `tout le monde`."
+let messageFr "L'expression est `tout le monde`."
+let description "Corrects `tous le monde` to `tout le monde`."
+let descriptionFr "Corrige `tous le monde` en `tout le monde`."
+let kind "Agreement"
+let becomes "tout"
+
+test "Tous le monde est là." "Tout le monde est là."
+allows "Tout le monde est là."
+allows "Ils sont tous là."
