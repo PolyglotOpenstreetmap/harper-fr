@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # After the Makefile of sk-spell/harper-sk, copyright 2026 Branislav Klocok.
 #
-# Rebuild the French data for Harper from the dictionary in LibreOffice/dictionaries.
+# Rebuild the French data for Harper from the dictionary Firefox has, in mozilla-l10n/firefox-l10n.
 #
 #   make               fetch + build
 #   make fetch         clone or update the source (only the French folder)
@@ -10,12 +10,12 @@
 #   make check         unit tests, then hold data and plugin against hunspell
 #
 # To build against an existing checkout instead of cloning:
-#   make build UPSTREAM=../dictionaries
+#   make build UPSTREAM=../firefox-l10n
 
-SOURCE_URL ?= https://github.com/LibreOffice/dictionaries.git
+SOURCE_URL ?= https://github.com/mozilla-l10n/firefox-l10n.git
 FREQ_URL   ?= https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/fr/fr_full.txt
-UPSTREAM   ?= upstream/dictionaries
-FOLDER      = fr_FR/dictionaries
+UPSTREAM   ?= upstream/firefox-l10n
+FOLDER      = fr/extensions/spellcheck/hunspell
 DATA       ?= data
 PYTHON     ?= python3
 # The OpenSubtitles frequency list (content CC BY-SA 4.0). Not committed.
@@ -24,7 +24,7 @@ ACCEPTS    ?= plugin/target/release/examples/accepts
 
 # The last change of the French files, not of the repository, which holds many languages.
 # Lazy, so that it asks the checkout `make fetch` has just made.
-REV = $(shell git -C $(UPSTREAM) log -1 --format='%h (%ad)' --date=short -- $(FOLDER)/fr.dic $(FOLDER)/fr.aff 2>/dev/null || echo unknown)
+REV = $(shell git -C $(UPSTREAM) log -1 --abbrev=12 --format='%h (%ad)' --date=short -- $(FOLDER)/fr.dic $(FOLDER)/fr.aff 2>/dev/null || echo unknown)
 
 .PHONY: all fetch build freq-classes test precision coverage check
 
@@ -43,7 +43,7 @@ fetch:
 
 build:
 	$(PYTHON) scripts/build_data.py $(UPSTREAM)/$(FOLDER)/fr -o $(DATA) --source-rev "$(REV)"
-	@echo "built from LibreOffice/dictionaries $(REV)"
+	@echo "built from mozilla-l10n/firefox-l10n $(REV)"
 
 $(FREQ_LIST):
 	curl -sSfL -o $@ "$(FREQ_URL)"

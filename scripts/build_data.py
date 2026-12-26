@@ -15,7 +15,7 @@ dictionary.dict and annotations.json are in Harper's own format. fr.aff treats e
 prefixes, which would multiply the word list: arbre, l'arbre, d'arbre, qu'arbre … So they are left
 out of the list, and elision.tsv carries them to the plugin (plugin/src/spell/elision.rs).
 
-Usage: build_data.py upstream/dictionaries/fr_FR/dictionaries/fr -o data [--source-rev REV]
+Usage: build_data.py upstream/firefox-l10n/fr/extensions/spellcheck/hunspell/fr -o data [--source-rev REV]
 """
 import argparse
 import json
@@ -58,8 +58,8 @@ INVARIABLE = chr(FIRST_FLAG - 1)
 
 LICENCE = [
     "French dictionary data for Harper.",
-    "Derived from the French spelling dictionary \"Classique\" of Grammalecte (Dicollecte), version 7.7",
-    "<https://grammalecte.net/>, by Olivier R. and contributors, as distributed in LibreOffice/dictionaries.",
+    "Derived from the French spelling dictionary \"Toutes variantes\" of Grammalecte (Dicollecte), version 7.7",
+    "<https://grammalecte.net/>, by Olivier R. and contributors, as distributed in mozilla-l10n/firefox-l10n.",
     "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of",
     "the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.",
     "GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.",

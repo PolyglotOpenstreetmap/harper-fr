@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: Apache-2.0
 #
-# Watch LibreOffice/dictionaries and open a pull request whenever rebuilding the data would
+# Watch mozilla-l10n/firefox-l10n and open a pull request whenever rebuilding the data would
 # change them. After the workflow of the same name in sk-spell/harper-sk.
 #
 # Needs "Allow GitHub Actions to create and approve pull requests" in the settings of the
 # repository (Actions, General).
 
-name: Sync from LibreOffice/dictionaries
+name: Sync from mozilla-l10n/firefox-l10n
 
 on:
   schedule:
@@ -67,11 +67,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
           git add data/
-          git commit -m "Rebuild data from LibreOffice/dictionaries ${REV}"
+          git commit -m "Rebuild data from mozilla-l10n/firefox-l10n ${REV}"
           git push -f -u origin "$BRANCH"
 
           {
-            echo "\`LibreOffice/dictionaries\` moved to \`${REV}\`, and regenerating the data"
+            echo "\`mozilla-l10n/firefox-l10n\` moved to \`${REV}\`, and regenerating the data"
             echo "gives a different result. The diff is generated: review it, do not edit it. A"
             echo "wrong word is for Grammalecte to fix, a wrong translation is a bug in \`scripts/\`."
             echo
@@ -82,5 +82,5 @@ jobs:
           if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             echo "A pull request for this revision is open already."
           else
-            gh pr create --title "Rebuild data from LibreOffice/dictionaries ${REV}" --body-file body.md
+            gh pr create --title "Rebuild data from mozilla-l10n/firefox-l10n ${REV}" --body-file body.md
           fi

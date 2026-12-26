@@ -49,7 +49,7 @@ jobs:
         run: |
           make fetch
           rev=$(sed -n 's/^# Source revision: \([0-9a-f]*\).*/\1/p' data/dictionary.dict)
-          git -C upstream/dictionaries checkout --detach "$rev"
+          git -C upstream/firefox-l10n checkout --detach "$rev"
 
       - name: Unit tests of the scripts
         run: make test

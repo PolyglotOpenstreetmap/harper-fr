@@ -4,9 +4,9 @@ French for [Harper](https://github.com/Automattic/harper), the offline grammar a
 checker: a language plugin, `harper-fr.wasm`, and the data it is built from.
 
 **The dictionary is the work of the [Grammalecte](https://grammalecte.net) project** (formerly
-Dicollecte), by Olivier R. and contributors. This repository translates the hunspell version in
-[LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries) into files the plugin can
-read, and keeps that translation re-runnable. It follows
+Dicollecte), by Olivier R. and contributors. This repository translates the hunspell version that
+Firefox has, in [mozilla-l10n/firefox-l10n](https://github.com/mozilla-l10n/firefox-l10n/tree/main/fr/extensions/spellcheck/hunspell),
+into files the plugin can read, and keeps that translation re-runnable. It follows
 [sk-spell/harper-sk](https://github.com/sk-spell/harper-sk), which does this for Slovak, and
 uses code of [harper-german](https://github.com/Dronakurl/harper-german). It is unofficial, and
 neither Grammalecte nor Harper has reviewed it. Grammalecte is a grammar checker of its own, with
@@ -38,7 +38,7 @@ themselves.
 
 | Path | What it is |
 |---|---|
-| `data/dictionary.dict` | word list: 85,977 entries, expanding to 454,592 word forms |
+| `data/dictionary.dict` | word list: 88,381 entries, expanding to 476,038 word forms |
 | `data/annotations.json` | affix classes and suggestion hints (REP, MAP, KEY, TRY) |
 | `data/elision.tsv` | which forms may follow *l'*, *d'*, *qu'*, *j'* and so on |
 | `data/keepcase.txt`, `nosuggest.txt` | words with one fixed capitalization; words never suggested |
@@ -55,7 +55,7 @@ the plugin needs can go in `data/supplement.tsv` (`word<TAB>why`), which does no
 
 ```sh
 make                 # clone or update the source, then regenerate data/
-make build UPSTREAM=../dictionaries
+make build UPSTREAM=../firefox-l10n
 make check           # unit tests and the checks against hunspell (needs hunspell and Rust)
 ```
 
@@ -73,11 +73,12 @@ away: only a third person has *s'* without *d'*, only an infinitive or a present
 *d'* and *n'*. The generator stores what it can tell this way, and the grammar rules use it.
 
 **No trim.** Slovak expands to 2.9 million forms and has to be cut down to fit in memory. French
-has 455,000 once the elisions are apart, so the plugin holds the whole list.
+has 476,000 once the elisions are apart, so the plugin holds the whole list.
 
-**Spelling.** The source is the dictionary its authors call *Classique*: the usual spelling, with
-few of the forms of the 1990 reform. *Connaitre*, *aout* and *cout* are reported, as are capitals
-without their accent (*Etat*) and *oe* for *œ* (*coeur*).
+**Spelling.** The source is the dictionary its authors call *Toutes variantes*. It has the usual
+spelling and that of the 1990 reform, which are both correct: *connaître* and *connaitre*, *août*
+and *aout*. The plugin does not look at whether a text mixes them. Capitals without their accent
+(*Etat*) and *oe* for *œ* (*coeur*) are reported.
 
 ## How faithful is it
 
@@ -85,7 +86,7 @@ hunspell with the source files is the judge. Both checks run in CI.
 
 | Check | Question | Current |
 |---|---|---|
-| precision | is every form we generate a word hunspell accepts? | all 454,592, and all 469,212 with something elided |
+| precision | is every form we generate a word hunspell accepts? | all 476,038, and all 493,060 with something elided |
 | coverage | of the 200,000 most common words in subtitles, which do we judge differently? | none |
 
 The coverage check looks at words without a hyphen; the plugin checks *est-ce* part by part. The

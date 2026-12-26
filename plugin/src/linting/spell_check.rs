@@ -332,6 +332,9 @@ mod tests {
             "Les étudiant·e·s et les étudiant(e)s de l'« école ».",
             "Il roule à 80 km/h jusqu'à Saint-Denis.",
             "J'ai vu l'œuvre : ça, là, où, naïve, Noël.",
+            // Both spellings of the words the reform of 1990 changed.
+            "Il faut connaître le coût de l'huître en août et ouvrir la boîte.",
+            "Il faut connaitre le cout de l'huitre en aout et ouvrir la boite.",
         ] {
             assert_clean(rule(), text);
         }
@@ -364,6 +367,9 @@ mod tests {
             ("aujourdhui", "aujourd'hui"),
             ("apeler", "appeler"),
             ("malgrés", "malgré"),
+            // The usual spelling before the one of 1990.
+            ("conaître", "connaître"),
+            ("conaitre", "connaitre"),
         ] {
             let found = suggestions(wrong);
             assert_eq!(

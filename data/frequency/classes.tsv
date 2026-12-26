@@ -32,6 +32,7 @@ abaissais	1
 abaissant	1
 abaisse	1
 abaisse-langue	1
+abaisse-langues	1
 abaissement	1
 abaissent	1
 abaisser	2
@@ -171,6 +172,15 @@ abhorrent	1
 abhorré	1
 abidjan	1
 abigail	2
+abime	1
+abiment	1
+abimer	1
+abimes	1
+abimez	1
+abimé	1
+abimée	1
+abimées	1
+abimés	1
 abject	1
 abjecte	1
 abjectes	1
@@ -765,6 +775,7 @@ accordiez	1
 accordions	1
 accordons	1
 accords	2
+accordè	1
 accordèrent	1
 accordé	2
 accordée	2
@@ -889,6 +900,8 @@ accroissant	1
 accroissement	1
 accroissent	1
 accroissez	1
+accroit	1
+accroitre	1
 accros	2
 accroupi	1
 accroupie	1
@@ -1008,6 +1021,8 @@ accusées	1
 accusés	2
 accède	2
 accèdent	1
+accèdera	1
+accèderai	1
 accèdes	1
 accès	3
 accéda	1
@@ -1025,6 +1040,8 @@ accédons	1
 accédé	1
 accélère	2
 accélèrent	1
+accélèrera	1
+accélèrerait	1
 accélères	1
 accéléra	1
 accélérais	1
@@ -1304,6 +1321,8 @@ actus	1
 acté	1
 actéon	1
 acuité	1
+acuponcteur	1
+acuponcture	1
 acupuncteur	1
 acupunctrice	1
 acupuncture	1
@@ -2022,6 +2041,9 @@ affublé	1
 affublée	1
 affublés	1
 affure	1
+affut	1
+affuté	1
+affutée	1
 afférente	1
 afférents	1
 affût	2
@@ -2062,6 +2084,7 @@ after	2
 after-shave	1
 aftershave	1
 ag	1
+aga	1
 agace	2
 agacement	1
 agacent	1
@@ -2359,6 +2382,7 @@ aguicheuses	1
 aguiché	1
 agît	1
 ah	3
+ahi	1
 ahmad	1
 ahmed	2
 ahmedabad	1
@@ -2371,6 +2395,7 @@ ahurissante	1
 ahurissantes	1
 ahurissants	1
 ai	3
+aicha	1
 aida	1
 aidaient	1
 aidais	2
@@ -2462,6 +2487,8 @@ aiguisés	1
 aigus	1
 aiguë	2
 aiguës	1
+aigüe	1
+aigües	1
 ail	2
 aile	2
 aileron	1
@@ -2520,6 +2547,7 @@ aimez	3
 aimiez	2
 aimions	1
 aimons	2
+aimè	1
 aimèrent	1
 aimé	3
 aimée	2
@@ -2529,6 +2557,9 @@ ain	2
 aine	1
 aines	1
 ainsi	3
+ainé	1
+ainée	1
+ainés	1
 air	3
 aira	1
 airai	1
@@ -2950,6 +2981,7 @@ allié	2
 alliée	2
 alliées	1
 alliés	2
+allo	2
 alloc	1
 allocation	1
 allocations	1
@@ -3039,6 +3071,7 @@ allège	1
 allègement	1
 allègements	1
 allègent	1
+allègera	1
 allègre	1
 allègrement	1
 allègue	1
@@ -3071,6 +3104,7 @@ allégories	1
 allégorique	1
 allégrement	1
 allégresse	1
+allégro	1
 alléguant	1
 allégué	1
 allégé	1
@@ -3119,6 +3153,7 @@ alphabétisation	1
 alphabétiser	1
 alphanumérique	1
 alphanumériques	1
+alphas	1
 alphonse	2
 alpin	1
 alpine	1
@@ -3168,7 +3203,9 @@ altruiste	1
 altruistes	1
 altère	1
 altèrent	1
+altèrera	1
 altères	1
+altéa	1
 altérait	1
 altérant	1
 altération	1
@@ -3196,6 +3233,7 @@ alvéoles	1
 alya	1
 alyssa	1
 alzheimer	2
+alène	1
 alèse	1
 alèses	1
 aléa	1
@@ -3301,6 +3339,8 @@ ambiguë	1
 ambiguës	1
 ambiguïté	1
 ambiguïtés	1
+ambigüe	1
+ambigüité	1
 ambitieuse	2
 ambitieuses	1
 ambitieux	2
@@ -3418,6 +3458,7 @@ amirauté	1
 amiraux	1
 amis	3
 amish	1
+amishs	1
 amitié	2
 amitiés	2
 amman	1
@@ -3556,6 +3597,7 @@ amputée	1
 amputées	1
 amputés	1
 ampère	1
+ampèreheure	1
 ampères	1
 ampérage	1
 amsterdam	2
@@ -3748,6 +3790,7 @@ anarchiques	1
 anarchisme	1
 anarchiste	1
 anarchistes	1
+anas	1
 anastasia	1
 anastasie	1
 anastomose	1
@@ -4264,6 +4307,7 @@ antidotes	1
 antidouleur	1
 antidouleurs	1
 antidrogue	1
+antidrogues	1
 antidémocratique	1
 antidépresseur	1
 antidépresseurs	2
@@ -4310,6 +4354,7 @@ antipathiques	1
 antipatriotique	1
 antipelliculaire	1
 antipersonnel	1
+antipersonnelle	1
 antipodes	1
 antipoison	1
 antipollution	1
@@ -4438,6 +4483,7 @@ aorte	2
 aortique	1
 aortiques	1
 aoste	1
+aout	1
 août	2
 aoûtat	1
 aoûtats	1
@@ -4596,6 +4642,11 @@ apparaisses	1
 apparaissez	1
 apparaissiez	1
 apparaissons	1
+apparait	2
+apparaitra	1
+apparaitrait	1
+apparaitre	1
+apparaitront	1
 apparat	1
 apparats	1
 apparaît	2
@@ -5033,6 +5084,7 @@ apprêtée	1
 apprêtés	1
 apprîmes	1
 appui	2
+appui-tête	1
 appuie	2
 appuie-tête	1
 appuient	1
@@ -5083,6 +5135,7 @@ après-demain	2
 après-dîner	1
 après-guerre	1
 après-midi	3
+après-midis	1
 après-rasage	1
 après-shampoing	1
 après-shampooing	1
@@ -5577,6 +5630,7 @@ arrivistes	1
 arrivons	2
 arrivâmes	1
 arrivât	1
+arrivè	1
 arrivèrent	1
 arrivé	3
 arrivée	3
@@ -5751,6 +5805,8 @@ arts	2
 arturo	2
 artère	2
 artères	2
+artéfact	1
+artéfacts	1
 artémis	1
 artémise	1
 artériel	1
@@ -5835,6 +5891,7 @@ asnières	1
 asocial	1
 asociale	1
 asociaux	1
+aspartam	1
 aspartame	1
 aspect	2
 aspects	2
@@ -6132,6 +6189,7 @@ assoiffé	2
 assoiffée	1
 assoiffées	1
 assoiffés	1
+assoir	2
 assoira	1
 assoirai	1
 assoirais	1
@@ -6832,6 +6890,7 @@ attroupements	1
 attroupent	1
 attrouper	1
 attroupés	1
+attèle	1
 atténuant	1
 atténuante	1
 atténuantes	1
@@ -7240,6 +7299,9 @@ autorégulation	1
 autos	1
 autosatisfaction	1
 autostimulation	1
+autostop	1
+autostoppeur	1
+autostoppeurs	1
 autosuffisance	1
 autosuffisant	1
 autosuffisante	1
@@ -7345,6 +7407,7 @@ avant-garde	1
 avant-gardes	1
 avant-gardiste	1
 avant-gardistes	1
+avant-gout	1
 avant-goût	1
 avant-guerre	1
 avant-hier	2
@@ -7595,6 +7658,8 @@ avunculaire	1
 avènement	1
 avère	2
 avèrent	1
+avèrera	1
+avèrerait	1
 avères	1
 avé	1
 avéra	1
@@ -7766,10 +7831,13 @@ baby-foot	1
 baby-sitter	2
 baby-sitters	1
 baby-sitting	2
+babyfoot	1
 babylone	2
 babylonien	1
 babylonienne	1
 babyloniens	1
+babysitteur	1
+babysitting	1
 bac	2
 baccalauréat	1
 baccara	1
@@ -8212,6 +8280,8 @@ ballotter	1
 ballotté	1
 ballottée	1
 ballottés	1
+balloté	1
+ballotés	1
 balluchon	1
 balnéaire	1
 balnéaires	1
@@ -8945,6 +9015,7 @@ beaux-fils	1
 beaux-frères	1
 beaux-parents	1
 beaux-pères	1
+bebop	1
 bec	2
 bec-de-lièvre	1
 becca	2
@@ -9039,6 +9110,7 @@ benjoin	1
 benne	2
 benner	1
 bennes	1
+benoit	1
 benoît	2
 bentham	1
 bentley	2
@@ -9161,6 +9233,7 @@ bestiau	1
 bestiaux	1
 bestiole	2
 bestioles	2
+bestseller	1
 beth	2
 bethany	2
 bethléem	1
@@ -9461,6 +9534,7 @@ biodiversité	1
 biodynamique	1
 biodégradable	1
 biodégradables	1
+biofeedback	1
 biofilm	1
 biographe	1
 biographes	1
@@ -9635,6 +9709,7 @@ bizarres	2
 bizarroïde	1
 bizarroïdes	1
 bizet	1
+bizness	1
 bizut	2
 bizutage	1
 bizutages	1
@@ -9663,7 +9738,10 @@ black	2
 black-out	1
 blackbouler	1
 blackboulé	1
+blackjack	1
 blacklisté	1
+blackout	1
+blackouts	1
 blacks	2
 blafard	1
 blafarde	1
@@ -10067,6 +10145,7 @@ boiteuse	1
 boiteuses	1
 boiteux	2
 boitez	1
+boitier	1
 boitiez	1
 boitillant	1
 boitille	1
@@ -10084,6 +10163,9 @@ bolchevique	1
 bolcheviques	1
 bolchevisme	1
 bolchéviks	1
+bolchévique	1
+bolchéviques	1
+bolchévisme	1
 bolduc	1
 bolet	1
 bolide	1
@@ -10134,6 +10216,8 @@ bombe	3
 bomber	1
 bombes	2
 bombez	1
+bombonne	1
+bombonnes	1
 bombons	1
 bombyx	1
 bombé	1
@@ -10186,6 +10270,8 @@ bonhomie	1
 bonhomme	2
 bonhommes	1
 boni	1
+boniche	1
+boniches	1
 boniface	1
 bonifie	1
 bonifient	1
@@ -10310,6 +10396,7 @@ bornéo	1
 bornés	1
 borough	1
 bort	1
+bortch	1
 bortsch	1
 boréal	1
 boréale	1
@@ -10596,6 +10683,7 @@ bougées	1
 bougés	1
 bouh	1
 boui-boui	1
+bouiboui	1
 bouillabaisse	1
 bouillais	1
 bouillait	1
@@ -10927,6 +11015,8 @@ boycottons	1
 boycotts	1
 boycotté	1
 boys	2
+boyscout	1
+boyscouts	1
 boîte	3
 boîtes	2
 boîtier	1
@@ -11572,6 +11662,30 @@ bruitage	1
 bruitages	1
 bruiteur	1
 bruits	2
+brulaient	1
+brulais	1
+brulait	1
+brulant	1
+brulante	1
+brulants	1
+brule	1
+brulent	1
+bruler	1
+brulera	1
+brulerai	1
+brulerais	1
+brulerait	1
+bruleras	1
+bruleront	1
+brules	1
+brulez	1
+brulons	1
+brulure	1
+brulures	1
+brulé	2
+brulée	1
+brulées	1
+brulés	1
 brume	2
 brumes	1
 brumeuse	1
@@ -11708,6 +11822,11 @@ buccal	1
 buccale	1
 buccales	1
 buccaux	1
+buche	1
+bucher	1
+bucheron	1
+bucherons	1
+buches	1
 buckingham	2
 bucolique	1
 bucoliques	1
@@ -11798,6 +11917,8 @@ burin	1
 burins	1
 buriné	1
 burinée	1
+burka	1
+burkas	1
 burkina	1
 burlesque	1
 burlesques	1
@@ -11806,6 +11927,7 @@ burne	1
 burnes	1
 burnet	1
 burnous	1
+burnout	1
 burnside	1
 burqa	1
 burrata	1
@@ -11901,6 +12023,7 @@ buée	1
 by-pass	1
 bye	2
 bye-bye	2
+bypass	1
 byron	2
 byte	1
 bytes	1
@@ -12048,6 +12171,7 @@ béguins	1
 bégum	1
 bélier	2
 béliers	1
+bélouga	1
 béluga	1
 bélugas	1
 bémol	1
@@ -12250,6 +12374,8 @@ cabré	1
 cabs	1
 cac	1
 caca	2
+cacahouète	1
+cacahouètes	1
 cacahuète	2
 cacahuètes	2
 cacao	2
@@ -12301,6 +12427,9 @@ cachiez	1
 cachions	1
 cachons	1
 cachot	2
+cachoteries	1
+cachotier	1
+cachotière	1
 cachots	1
 cachotterie	1
 cachotteries	1
@@ -12408,6 +12537,7 @@ cafteur	1
 cafteurs	1
 cafteuse	1
 cafté	1
+cafète	1
 café	3
 café-théâtre	1
 caféine	2
@@ -12848,6 +12978,8 @@ caméléon	2
 caméléons	1
 caméo	1
 caméra	3
+caméraman	2
+caméramans	1
 caméras	2
 camériste	1
 camés	1
@@ -13004,6 +13136,7 @@ canotage	1
 canotier	1
 canotiers	1
 canots	1
+canoé	1
 canoë	2
 canoës	1
 cantal	1
@@ -13062,6 +13195,7 @@ capacité	2
 capacités	2
 cape	2
 capeline	1
+capella	1
 capes	1
 capet	1
 capharnaüm	1
@@ -13401,6 +13535,7 @@ caritative	1
 caritatives	1
 cariée	1
 cariées	1
+carjacking	1
 carl	2
 carla	2
 carlin	1
@@ -13601,6 +13736,7 @@ casez	1
 cash	2
 cash-flow	1
 casher	1
+cashers	1
 cashmere	1
 casier	2
 casiers	2
@@ -13634,15 +13770,21 @@ cassation	1
 cassave	1
 casse	2
 casse-cou	1
+casse-couille	1
 casse-couilles	1
+casse-cous	1
+casse-croute	1
 casse-croûte	1
 casse-croûtes	1
 casse-dalle	1
+casse-dalles	1
 casse-graine	1
 casse-gueule	1
+casse-noisette	1
 casse-noisettes	1
 casse-noix	1
 casse-pattes	1
+casse-pied	1
 casse-pieds	1
 casse-pipe	1
 casse-tête	1
@@ -14243,6 +14385,9 @@ chahuts	1
 chahuté	1
 chai	1
 chaillot	1
+chaine	2
+chaines	1
+chainon	1
 chair	2
 chaire	1
 chaires	1
@@ -14370,6 +14515,7 @@ chanceuses	1
 chanceux	2
 chancre	1
 chancres	1
+chancèle	1
 chandail	1
 chandails	1
 chandeleur	1
@@ -14412,6 +14558,7 @@ changez	2
 changiez	1
 changions	1
 changsha	1
+changè	1
 changèrent	1
 changé	3
 changée	2
@@ -14704,6 +14851,7 @@ chassant	1
 chasse	3
 chasse-mouches	1
 chasse-neige	1
+chasse-neiges	1
 chassent	2
 chasser	2
 chassera	1
@@ -14872,8 +15020,10 @@ cheap	1
 check-list	1
 check-point	1
 check-up	1
+checklist	1
 checkpoint	1
 checkpoints	1
+checkup	1
 cheddar	1
 cheerleader	1
 cheerleaders	1
@@ -14887,8 +15037,10 @@ chef-lieu	1
 cheffe	1
 chefs	2
 cheftaine	1
+cheik	1
 cheikh	1
 cheikhs	1
+cheiks	1
 chelem	1
 chelou	1
 chelous	1
@@ -14959,6 +15111,7 @@ cherchez	3
 cherchiez	2
 cherchions	2
 cherchons	2
+cherchè	1
 cherchèrent	1
 cherché	2
 cherchée	2
@@ -15281,6 +15434,8 @@ chlamydias	1
 chlamydiose	1
 chleuh	1
 chleuhs	1
+chlingue	1
+chlingues	1
 chloral	1
 chloramine	1
 chloramphénicol	1
@@ -15699,6 +15854,7 @@ ci-après	1
 ci-dessous	1
 ci-dessus	1
 ci-devant	1
+ci-git	1
 ci-gît	1
 ci-joint	1
 ci-jointe	1
@@ -15772,6 +15928,7 @@ cigarillos	1
 cigogne	1
 cigognes	1
 ciguë	1
+cigüe	1
 cil	1
 cilice	1
 cilla	1
@@ -16202,6 +16359,7 @@ clay	2
 claymore	1
 claymores	1
 clean	2
+cleans	1
 clearing	1
 clebs	1
 clef	2
@@ -16343,6 +16501,8 @@ cloisonnement	1
 cloisonner	1
 cloisonné	1
 cloisons	1
+cloitré	1
+cloitrée	1
 clomiphène	1
 clonage	1
 clonazépam	1
@@ -16423,6 +16583,7 @@ club-house	1
 clubber	1
 clubbers	1
 clubbing	1
+clubhouse	1
 clubs	2
 cluny	1
 cluster	1
@@ -16749,6 +16910,8 @@ cois	1
 coke	2
 cokes	1
 col	2
+cola	1
+colas	1
 colback	1
 colbert	1
 colby	2
@@ -17088,6 +17251,7 @@ combattent	1
 combattes	1
 combattez	1
 combattiez	1
+combattif	1
 combattions	1
 combattirent	1
 combattit	1
@@ -17155,6 +17319,7 @@ combustibles	1
 combustion	2
 combustions	1
 come-back	1
+comeback	1
 comestible	1
 comestibles	1
 comice	1
@@ -17230,6 +17395,7 @@ commences	2
 commencez	2
 commenciez	1
 commencions	1
+commencè	1
 commencèrent	1
 commencé	3
 commencée	1
@@ -17447,6 +17613,7 @@ comparaisse	1
 comparaissent	1
 comparaissez	1
 comparait	1
+comparaitre	1
 comparant	1
 comparateur	1
 comparatif	1
@@ -17631,6 +17798,8 @@ complète	2
 complètement	3
 complètements	1
 complètent	1
+complètera	1
+complèterai	1
 complètes	1
 complément	1
 complémentaire	1
@@ -17640,6 +17809,7 @@ compléments	1
 complétais	1
 complétait	1
 complétant	1
+complétement	2
 compléter	2
 complétera	1
 compléterai	1
@@ -17825,6 +17995,7 @@ comptais	2
 comptait	2
 comptant	2
 compte	3
+compte-goutte	1
 compte-gouttes	1
 compte-rendu	2
 compte-tours	1
@@ -17903,6 +18074,10 @@ comédies	2
 con	3
 conakry	1
 conan	1
+conard	1
+conards	1
+conasse	1
+conasses	1
 concasseur	1
 concassé	1
 concave	1
@@ -18598,6 +18773,18 @@ connaissez	3
 connaissiez	2
 connaissions	1
 connaissons	2
+connait	2
+connaitra	1
+connaitrai	1
+connaitraient	1
+connaitrais	1
+connaitrait	1
+connaitras	1
+connaitre	2
+connaitrez	1
+connaitriez	1
+connaitrons	1
+connaitront	1
 connard	3
 connards	2
 connasse	2
@@ -18827,6 +19014,10 @@ conservées	1
 conservés	1
 considère	2
 considèrent	2
+considèrera	1
+considèrerai	1
+considèrerais	1
+considèrerait	1
 considères	1
 considéra	1
 considérable	2
@@ -19584,14 +19775,18 @@ contrefort	1
 contreforts	1
 contrefous	1
 contrefout	1
+contremaitre	1
+contremaitres	1
 contremaître	2
 contremaîtres	1
+contremesures	1
 contrepartie	1
 contreparties	1
 contreplaqué	1
 contrepoids	1
 contrepoint	1
 contrepoison	1
+contreproductif	1
 contrer	2
 contrera	1
 contreras	1
@@ -19599,6 +19794,7 @@ contres	1
 contresens	1
 contresigner	1
 contresigné	1
+contrespionnage	1
 contretemps	2
 contrevenant	1
 contrevenants	1
@@ -19896,6 +20092,7 @@ cool	3
 coolie	1
 coolies	1
 coolitude	1
+cools	2
 coop	2
 cooper	2
 coopté	1
@@ -19989,6 +20186,7 @@ copiée	1
 copiées	1
 copiés	1
 copolymère	1
+copra	1
 coproculture	1
 coproducteur	1
 coproducteurs	1
@@ -20125,6 +20323,8 @@ cornes	2
 cornet	1
 cornets	1
 cornette	1
+cornflake	1
+cornflakes	1
 corniaud	1
 corniauds	1
 corniche	1
@@ -20582,14 +20782,19 @@ coupants	1
 coupe	3
 coupe-boulon	1
 coupe-boulons	1
+coupe-chou	1
+coupe-cigare	1
 coupe-circuit	1
+coupe-circuits	1
 coupe-coupe	1
 coupe-faim	1
 coupe-feu	1
 coupe-file	1
 coupe-gorge	1
+coupe-gorges	1
 coupe-jambon	1
 coupe-jarrets	1
+coupe-ongle	1
 coupe-ongles	1
 coupe-papier	1
 coupe-vent	1
@@ -20828,11 +21033,24 @@ cousu	2
 cousue	1
 cousues	1
 cousus	1
+cout	1
+coutait	1
+coute	2
 couteau	3
 couteaux	2
 coutelas	1
 coutelier	1
 coutellerie	1
+coutent	1
+couter	1
+coutera	1
+couterait	1
+coutes	1
+couteuse	1
+couteuses	1
+couteux	1
+coutez	1
+couts	1
 coutume	2
 coutumes	2
 coutumier	1
@@ -20844,6 +21062,7 @@ couturier	1
 couturiers	1
 couturière	1
 couturières	1
+couté	1
 couvade	1
 couvain	1
 couvais	1
@@ -20903,6 +21122,7 @@ coué	1
 coven	1
 covenant	1
 cover-girl	1
+covergirl	1
 covoiturage	1
 cow-boy	2
 cow-boys	2
@@ -21317,6 +21537,7 @@ crispé	1
 crispée	1
 crispées	1
 crispés	1
+criss	1
 crissant	1
 crisse	2
 crissement	1
@@ -21467,6 +21688,7 @@ croisée	2
 croisées	1
 croisés	2
 croit	3
+croitre	1
 croix	2
 croix-rouge	1
 cromlech	1
@@ -21489,6 +21711,7 @@ croque-morts	1
 croquembouche	1
 croquemitaine	1
 croquemitaines	1
+croquemort	1
 croquent	1
 croquer	2
 croquerai	1
@@ -21558,6 +21781,10 @@ croustillantes	1
 croustillants	1
 croustille	1
 croustilles	1
+croute	1
+croutes	1
+crouton	1
+croutons	1
 croyable	2
 croyables	1
 croyaient	2
@@ -21749,6 +21976,7 @@ crédits	2
 crédité	1
 créditée	1
 crédités	1
+crédo	1
 crédule	1
 crédules	1
 crédulité	1
@@ -22098,6 +22326,7 @@ curatives	1
 curaçao	1
 curcuma	1
 cure	2
+cure-dent	1
 cure-dents	1
 cure-pipe	1
 cure-pipes	1
@@ -22286,9 +22515,15 @@ cæcum	1
 cætera	1
 cède	2
 cèdent	1
+cèdera	1
+cèderai	1
+cèderait	1
+cèderons	1
+cèderont	1
 cèdes	1
 cèdre	1
 cèdres	1
+cèleri	1
 cène	1
 cèpe	1
 cèpes	1
@@ -22338,6 +22573,8 @@ célimène	1
 céline	2
 célèbre	2
 célèbrent	1
+célèbrera	1
+célèbrerons	1
 célèbres	2
 célébra	1
 célébraient	1
@@ -22376,6 +22613,7 @@ céphalique	1
 céphalo-rachidien	1
 céphalopode	1
 céphalopodes	1
+céphalorachidien	1
 céphalosporine	1
 céphalée	1
 céphalées	1
@@ -22397,6 +22635,7 @@ cérébrales	2
 cérébraux	1
 cérébro-spinal	1
 cérébro-spinale	1
+cérébrospinal	1
 cérémonial	1
 cérémoniale	1
 cérémonie	2
@@ -22639,6 +22878,7 @@ dany	1
 daoud	1
 daphné	2
 dara	1
+darce	1
 dard	1
 dardanelles	1
 darde	1
@@ -22732,6 +22972,9 @@ dealent	1
 dealer	2
 dealers	2
 deales	1
+dealeur	1
+dealeurs	1
+dealeuse	1
 dealez	1
 dealiez	1
 deals	1
@@ -22806,6 +23049,7 @@ demandez	3
 demandiez	2
 demandions	1
 demandons	2
+demandè	1
 demandèrent	1
 demandé	3
 demandée	2
@@ -23092,6 +23336,8 @@ dessinées	1
 dessinés	1
 dessouder	1
 dessoudé	1
+dessouler	1
+dessoulé	1
 dessous	2
 dessous-de-table	1
 dessoûle	1
@@ -23591,12 +23837,14 @@ diluées	1
 dilués	1
 dimanche	3
 dimanches	2
+dime	1
 dimension	2
 dimensionnel	1
 dimensionnelle	1
 dimensionnelles	1
 dimensionnels	1
 dimensions	2
+dimes	1
 diminua	1
 diminuaient	1
 diminuait	1
@@ -23623,6 +23871,8 @@ dimitri	2
 dimitris	1
 diméthylmercure	1
 dina	2
+dinais	1
+dinait	1
 dinant	1
 dinar	1
 dinard	1
@@ -23632,6 +23882,16 @@ dindes	1
 dindon	1
 dindonneau	1
 dindons	1
+dine	1
+dinent	1
+diner	2
+dinera	1
+dinerai	1
+dinerons	1
+diners	1
+dines	1
+dinette	1
+dinez	1
 ding	2
 dinghy	1
 dingo	2
@@ -23639,8 +23899,12 @@ dingos	1
 dingue	3
 dinguerie	1
 dingues	2
+diniez	1
+dinions	1
+dinons	1
 dinosaure	2
 dinosaures	2
+diné	1
 dioclétien	1
 diocèse	1
 diode	1
@@ -23925,6 +24189,16 @@ disparaissez	2
 disparaissiez	1
 disparaissions	1
 disparaissons	1
+disparait	2
+disparaitra	1
+disparaitrai	1
+disparaitraient	1
+disparaitrais	1
+disparaitrait	1
+disparaitras	1
+disparaitre	2
+disparaitrons	1
+disparaitront	1
 disparate	1
 disparates	1
 disparation	1
@@ -24724,6 +24998,7 @@ donnie	2
 donniez	2
 donnions	1
 donnons	2
+donnè	1
 donnèrent	1
 donné	3
 donnée	2
@@ -25143,6 +25418,8 @@ dribble	1
 dribbler	1
 dribbles	1
 dribblé	1
+drible	1
+dribler	1
 drifter	1
 drifters	1
 drill	1
@@ -25647,6 +25924,8 @@ débloqués	1
 déboguer	1
 déboires	1
 déboiser	1
+déboité	1
+déboitée	1
 débonnaire	1
 débonnaires	1
 déborah	1
@@ -25954,6 +26233,12 @@ décevrez	1
 décevriez	1
 décevrons	1
 décevront	1
+déchaine	1
+déchainent	1
+déchainer	1
+déchainé	1
+déchainée	1
+déchainés	1
 déchanter	1
 déchanté	1
 décharge	2
@@ -26614,6 +26899,7 @@ décroissance	1
 décroissant	1
 décroissante	1
 décroissants	1
+décroit	1
 décrotter	1
 décroît	1
 décroître	1
@@ -27194,9 +27480,22 @@ dégourdi	1
 dégourdie	1
 dégourdir	1
 dégourdis	1
+dégout	1
+dégoutant	2
+dégoutante	1
+dégoutantes	1
+dégoutants	1
+dégoute	1
+dégoutent	1
+dégouter	1
+dégoutes	1
+dégoutez	1
 dégouttant	1
 dégoutte	1
 dégoutté	1
+dégouté	1
+dégoutée	1
+dégoutés	1
 dégoût	2
 dégoûtaient	1
 dégoûtais	1
@@ -27500,6 +27799,7 @@ délirer	1
 délires	2
 délirez	1
 déliriez	1
+délirium	1
 déliré	1
 délit	2
 délite	1
@@ -28238,6 +28538,7 @@ déplaise	1
 déplaisent	1
 déplaisez	1
 déplaisir	1
+déplait	1
 déplantoir	1
 déplaça	1
 déplaçable	1
@@ -30078,6 +30379,7 @@ ellipse	1
 ellipses	1
 elliptique	1
 elliptiques	1
+ellébore	1
 elm	1
 elsa	2
 eltsine	1
@@ -30229,6 +30531,8 @@ embobinez	1
 embobiné	1
 embobinée	1
 embobinés	1
+emboite	1
+emboitent	1
 embole	1
 embolie	1
 embolies	1
@@ -30363,6 +30667,7 @@ embryon	1
 embryonnaire	1
 embryonnaires	1
 embryons	1
+embuches	1
 embue	1
 embuent	1
 embuer	1
@@ -30641,6 +30946,7 @@ empirée	1
 empirées	1
 empirés	1
 empiète	1
+empiètement	1
 empiètent	1
 empiètes	1
 empiétait	1
@@ -30762,6 +31068,7 @@ emportait	1
 emportant	1
 emporte	2
 emporte-pièce	1
+emporte-pièces	1
 emportement	1
 emportements	1
 emportent	1
@@ -30951,6 +31258,7 @@ encapuchonnée	1
 encapuchonnés	1
 encart	1
 encarts	1
+encas	1
 encastre	1
 encastrer	1
 encastré	1
@@ -30986,6 +31294,15 @@ encerclé	2
 encerclée	1
 encerclées	1
 encerclés	2
+enchaine	1
+enchainement	1
+enchainent	1
+enchainer	1
+enchaines	1
+enchainé	1
+enchainée	1
+enchainées	1
+enchainés	1
 enchantaient	1
 enchantait	1
 enchante	2
@@ -31000,6 +31317,7 @@ enchanteresses	1
 enchanteur	1
 enchanteurs	1
 enchantez	1
+enchantè	1
 enchanté	3
 enchantée	2
 enchantées	1
@@ -31184,6 +31502,7 @@ encules	1
 enculeur	1
 enculeurs	1
 enculez	1
+enculè	1
 enculé	2
 enculée	1
 enculées	1
@@ -31358,6 +31677,7 @@ endymion	1
 endémie	1
 endémique	1
 endémiques	1
+enfaite	1
 enfance	2
 enfances	1
 enfant	3
@@ -32117,6 +32437,7 @@ ensorcelé	2
 ensorcelée	1
 ensorcelées	1
 ensorcelés	1
+ensorcèle	1
 ensuit	1
 ensuite	3
 ensuive	1
@@ -32338,7 +32659,32 @@ entraidés	1
 entraient	1
 entrailles	2
 entrain	2
+entrainaient	1
+entrainais	1
+entrainait	1
+entrainant	1
+entrainante	1
+entraine	1
+entrainement	2
+entrainements	1
+entrainent	1
+entrainer	2
+entrainera	1
+entrainerai	1
+entrainerais	1
+entrainerait	1
+entraines	1
+entraineur	1
+entraineurs	1
+entraineuse	1
+entrainez	1
+entrainiez	1
+entrainons	1
 entrains	1
+entrainé	2
+entrainée	1
+entrainées	1
+entrainés	1
 entrais	1
 entrait	2
 entrant	2
@@ -32430,6 +32776,9 @@ entrecroisés	1
 entrecuisse	1
 entrecôte	1
 entrecôtes	1
+entredéchirer	1
+entredévorent	1
+entredévorer	1
 entrefaites	1
 entrefilet	1
 entregent	1
@@ -32506,6 +32855,7 @@ entrerons	1
 entreront	1
 entres	2
 entresol	1
+entretemps	1
 entretenaient	1
 entretenais	1
 entretenait	1
@@ -32528,6 +32878,18 @@ entretiennent	1
 entretiennes	1
 entretiens	2
 entretient	1
+entretuaient	1
+entretuant	1
+entretue	1
+entretuent	1
+entretuer	2
+entretueront	1
+entretuez	1
+entretuiez	1
+entretuons	1
+entretué	1
+entretuées	1
+entretués	1
 entrevit	1
 entrevoient	1
 entrevoir	1
@@ -32745,6 +33107,9 @@ envolé	2
 envolée	2
 envolées	1
 envolés	1
+envoutante	1
+envoutement	1
+envouté	1
 envoya	1
 envoyai	1
 envoyaient	1
@@ -33049,6 +33414,7 @@ espèce	3
 espèces	2
 espère	3
 espèrent	2
+espèrerais	1
 espères	2
 espéra	1
 espérai	1
@@ -33151,6 +33517,7 @@ essayiez	2
 essayions	1
 essayiste	1
 essayons	2
+essayè	1
 essayèrent	1
 essayé	3
 essayée	1
@@ -33308,6 +33675,8 @@ estrades	1
 estradiol	1
 estragon	1
 estrapade	1
+estrogène	1
+estrogènes	1
 estropie	1
 estropier	1
 estropié	1
@@ -33324,6 +33693,7 @@ esv	1
 et	3
 etan	1
 etc	2
+etcétéra	1
 eth	1
 ethan	2
 ethel	2
@@ -34698,6 +35068,7 @@ fairbanks	1
 faire	3
 faire-part	1
 faire-valoir	1
+fairplay	1
 fairway	1
 fais	3
 faisabilité	1
@@ -34806,6 +35177,7 @@ fanatique	2
 fanatiquement	1
 fanatiques	2
 fanatisme	1
+fanclub	1
 fandango	1
 fane	1
 fanent	1
@@ -34974,6 +35346,8 @@ fast-food	2
 fast-foods	1
 faste	1
 fastes	1
+fastfood	1
+fastfoods	1
 fastidieuse	1
 fastidieuses	1
 fastidieux	1
@@ -35213,6 +35587,7 @@ federico	1
 fedex	1
 fedora	1
 feed-back	1
+feedback	1
 feeling	2
 feelings	1
 feignais	1
@@ -36374,6 +36749,8 @@ fluorite	1
 fluoroscopie	1
 fluorure	1
 flush	1
+flute	1
+flutes	1
 fluvial	1
 fluviale	1
 fluviales	1
@@ -37195,6 +37572,7 @@ foutus	2
 fox	2
 fox-terrier	1
 fox-trot	1
+foxtrot	1
 foyer	2
 foyers	2
 fr	1
@@ -37266,6 +37644,10 @@ fragmentés	1
 fragrance	1
 fragrances	1
 frai	1
+fraiche	1
+fraichement	1
+fraiches	1
+fraicheur	1
 fraie	1
 fraient	1
 fraies	1
@@ -37479,6 +37861,7 @@ fredonné	1
 free	2
 free-lance	1
 free-style	1
+freelance	1
 freesias	1
 freestyle	1
 freetown	1
@@ -37870,6 +38253,7 @@ fréquentées	1
 fréquentés	1
 frérot	2
 frérots	1
+frésias	1
 frétillant	1
 frétillante	1
 frétille	1
@@ -38020,6 +38404,7 @@ funestes	1
 funiculaire	1
 funk	2
 funky	1
+funs	1
 funèbre	2
 funèbres	2
 funéraille	1
@@ -38134,6 +38519,7 @@ futilité	1
 futilités	1
 futon	1
 futons	1
+futs	1
 futur	3
 future	2
 futures	2
@@ -38305,6 +38691,9 @@ fétu	1
 fétuque	1
 fétus	1
 février	2
+féérie	1
+féérique	1
+féériques	1
 fêler	1
 fêlure	1
 fêlures	1
@@ -38432,6 +38821,7 @@ gagnez	2
 gagniez	1
 gagnions	1
 gagnons	2
+gagnè	1
 gagnèrent	1
 gagné	3
 gagnée	2
@@ -38459,6 +38849,7 @@ gains	2
 gainé	1
 gainée	1
 gais	1
+gaité	1
 gal	1
 gala	2
 galaad	1
@@ -38603,6 +38994,7 @@ gamineries	1
 gamines	2
 gamins	2
 gamma	2
+gammas	1
 gamme	2
 gammes	1
 gammée	1
@@ -38624,6 +39016,7 @@ gangrener	1
 gangrené	1
 gangrenée	1
 gangrène	1
+gangréné	1
 gangs	2
 gangster	2
 gangsters	2
@@ -38688,13 +39081,16 @@ garde-barrière	1
 garde-boue	1
 garde-chasse	1
 garde-chiourme	1
+garde-chiourmes	1
 garde-corps	1
 garde-côte	1
 garde-côtes	2
 garde-fou	1
+garde-fous	1
 garde-frontière	1
 garde-malade	1
 garde-manger	1
+garde-meuble	1
 garde-meubles	1
 garde-robe	2
 garde-robes	1
@@ -38844,6 +39240,8 @@ gastro-entérologue	1
 gastro-intestinal	1
 gastro-intestinale	1
 gastro-intestinaux	1
+gastroentérite	1
+gastroentérologue	1
 gastronome	1
 gastronomes	1
 gastronomie	1
@@ -39281,10 +39679,12 @@ gisements	1
 gisent	1
 gisèle	1
 git	1
+gita	1
 gitan	2
 gitane	1
 gitanes	1
 gitans	2
+gite	1
 giton	1
 giulia	1
 giuseppe	1
@@ -39527,6 +39927,7 @@ gnangnan	1
 gnaque	1
 gnocchi	1
 gnocchis	1
+gnognote	1
 gnognotte	1
 gnome	1
 gnomes	1
@@ -39805,6 +40206,16 @@ gourés	1
 gousse	1
 gousses	1
 gousset	1
+gout	2
+goute	1
+goutent	1
+gouter	1
+gouters	1
+goutes	1
+gouteur	1
+gouteux	1
+goutez	1
+gouts	1
 gouttait	1
 goutte	2
 goutte-à-goutte	1
@@ -39815,6 +40226,9 @@ gouttes	2
 gouttière	1
 gouttières	1
 goutté	1
+gouté	1
+goutée	1
+goutés	1
 gouvernaient	1
 gouvernail	2
 gouvernails	1
@@ -40126,9 +40540,11 @@ grattait	1
 grattant	1
 gratte	2
 gratte-ciel	1
+gratte-ciels	1
 gratte-cul	1
 gratte-dos	1
 gratte-papier	1
+gratte-papiers	1
 grattement	1
 grattements	1
 grattent	1
@@ -40361,6 +40777,7 @@ grillait	1
 grillant	1
 grille	2
 grille-pain	2
+grille-pains	1
 grillent	1
 griller	2
 grillera	1
@@ -40521,6 +40938,7 @@ grogné	1
 grogs	1
 groin	1
 groins	1
+groles	1
 grolle	1
 grolles	1
 grommelant	1
@@ -40765,6 +41183,8 @@ gueux	1
 gugusse	1
 gugusses	1
 gui	1
+guibole	1
+guiboles	1
 guibolles	1
 guichet	2
 guichetier	1
@@ -41019,6 +41439,11 @@ gène	2
 gènes	2
 gère	2
 gèrent	1
+gèrera	1
+gèrerai	1
+gèrerais	1
+gèrerait	1
+gèreras	1
 gères	2
 géant	2
 géante	2
@@ -41371,6 +41796,7 @@ habitée	1
 habitées	1
 habités	1
 habsbourg	1
+hach	1
 hachage	1
 hache	2
 hacher	1
@@ -41392,6 +41818,9 @@ hachés	1
 hacienda	1
 hacker	2
 hackers	2
+hackeur	1
+hackeurs	1
+hackeuse	1
 hacking	1
 hacktivisme	1
 hacktiviste	1
@@ -41593,6 +42022,7 @@ happé	1
 happée	1
 happés	1
 hara-kiri	1
+harakiri	1
 harald	1
 haram	1
 harangue	1
@@ -41994,6 +42424,7 @@ hideuses	1
 hideux	2
 hie	1
 hier	3
+hifi	1
 higgs	1
 high	2
 high-tech	1
@@ -42168,6 +42599,7 @@ hokusai	1
 hold-up	2
 holding	1
 holdings	1
+holdup	1
 holistique	1
 holistiques	1
 hollandais	2
@@ -42317,6 +42749,7 @@ hoquet	1
 hoqueter	1
 hoquets	1
 hoquette	1
+hoquète	1
 horace	2
 horaire	2
 horaires	2
@@ -42374,6 +42807,7 @@ horripilante	1
 horripile	1
 hors	3
 hors-bord	1
+hors-bords	1
 hors-champ	1
 hors-concours	1
 hors-jeu	2
@@ -42422,6 +42856,8 @@ hot	2
 hot-dog	2
 hot-dogs	2
 hot-line	1
+hotdog	1
+hotdogs	1
 hotline	1
 hotte	1
 hottentot	1
@@ -42512,6 +42948,8 @@ huit	3
 huitaine	1
 huitième	2
 huitièmes	1
+huitre	1
+huitres	1
 hulule	1
 hululement	1
 hululements	1
@@ -43336,6 +43774,8 @@ ikebana	1
 il	3
 ilan	1
 ilana	1
+ile	2
+iles	1
 iliade	1
 iliana	1
 iliaque	1
@@ -44835,6 +45275,8 @@ indonésie	1
 indonésien	1
 indonésienne	1
 indonésiens	1
+indou	1
+indous	1
 indri	1
 indu	1
 indubitable	1
@@ -45604,6 +46046,11 @@ inquisitrice	1
 inquisitrices	1
 inquiète	3
 inquiètent	2
+inquiètera	1
+inquièterai	1
+inquièterais	1
+inquièterait	1
+inquièteront	1
 inquiètes	2
 inquiéta	1
 inquiétaient	1
@@ -46120,6 +46567,7 @@ intensifiée	1
 intensifiées	1
 intensifiés	1
 intensifs	2
+intension	1
 intensité	2
 intensive	1
 intensivement	1
@@ -46241,6 +46689,7 @@ interfacer	1
 interfaces	1
 interfère	1
 interfèrent	1
+interfèrera	1
 interfères	1
 interféraient	1
 interférait	1
@@ -46340,6 +46789,7 @@ interposée	1
 interposés	1
 interprète	2
 interprètent	1
+interprètera	1
 interprètes	1
 interpréta	1
 interprétaient	1
@@ -47022,6 +47472,7 @@ inévitablement	1
 inévitables	1
 io	1
 iode	1
+iodler	1
 iodure	1
 iodé	1
 ion	1
@@ -47470,6 +47921,8 @@ jamaïcain	1
 jamaïcaine	1
 jamaïcaines	1
 jamaïcains	1
+jamaïquain	1
+jamaïquains	1
 jamaïque	2
 jambalaya	1
 jambe	3
@@ -47651,6 +48104,7 @@ jerez	1
 jerk	1
 jerks	1
 jerrican	1
+jerricane	1
 jerricans	1
 jerry	3
 jerrycan	1
@@ -47688,6 +48142,8 @@ jetons	2
 jetpack	1
 jetpacks	1
 jets	2
+jetski	1
+jetstream	1
 jette	2
 jettent	2
 jettera	1
@@ -47747,6 +48203,7 @@ jiro	1
 jiu-jitsu	1
 jo	2
 joachim	1
+joailler	1
 joaillerie	1
 joaillier	1
 joailliers	1
@@ -47991,6 +48448,7 @@ jouxtait	1
 jouxtant	1
 jouxte	1
 jouxtent	1
+jouè	1
 jouèrent	1
 joué	3
 jouée	2
@@ -48101,6 +48559,7 @@ jujube	1
 jujubes	1
 juke-box	1
 juke-boxes	1
+jukebox	1
 julep	1
 juleps	1
 jules	2
@@ -48302,6 +48761,7 @@ kamikazes	1
 kamil	1
 kampala	1
 kamtchatka	1
+kan	1
 kana	1
 kanak	1
 kanaks	1
@@ -48315,12 +48775,14 @@ kanji	1
 kanjis	1
 kano	1
 kanpur	1
+kans	1
 kansas	2
 kant	1
 kaohsiung	1
 kapo	1
 kapos	1
 kappa	2
+kappas	1
 kaputt	1
 kara	2
 karachi	1
@@ -48494,6 +48956,7 @@ kierkegaard	1
 kiev	1
 kif	1
 kif-kif	1
+kife	1
 kiffaient	1
 kiffais	1
 kiffait	1
@@ -48505,6 +48968,7 @@ kifferais	1
 kiffes	1
 kiffez	1
 kiffé	1
+kifkif	1
 kigali	1
 kiki	2
 kikis	1
@@ -48611,6 +49075,8 @@ knack	1
 knickers	1
 knock-down	1
 knock-out	1
+knockdown	1
+knockout	1
 knoxville	1
 ko	2
 koala	1
@@ -48703,6 +49169,8 @@ kystique	1
 kyu	1
 kyushu	1
 kâma-sûtra	1
+kébab	1
+kébabs	1
 kéké	1
 képi	1
 képis	1
@@ -48859,6 +49327,7 @@ laissez-passer	2
 laissiez	2
 laissions	1
 laissons	2
+laissè	1
 laissèrent	1
 laissé	3
 laissé-pour-compte	1
@@ -48895,6 +49364,7 @@ lamas	1
 lambada	1
 lamballe	1
 lambda	1
+lambdas	1
 lambeau	1
 lambeaux	2
 lambel	1
@@ -48949,11 +49419,17 @@ lampées	1
 lamé	1
 lana	2
 lance	3
+lance-flamme	1
 lance-flammes	1
+lance-fusée	1
 lance-fusées	1
+lance-grenade	1
 lance-grenades	1
+lance-missile	1
 lance-missiles	1
+lance-pierre	1
 lance-pierres	1
+lance-roquette	1
 lance-roquettes	1
 lance-torpilles	1
 lancelot	2
@@ -49263,6 +49739,7 @@ lauréat	1
 lauréate	1
 lauréats	1
 lausanne	1
+lause	1
 lava	1
 lavable	1
 lavables	1
@@ -49284,6 +49761,7 @@ lave-auto	1
 lave-glace	1
 lave-linge	1
 lave-vaisselle	2
+lave-vaisselles	1
 lavement	1
 lavements	1
 lavent	1
@@ -49341,6 +49819,7 @@ le	3
 leader	2
 leaders	2
 leadership	1
+leadeur	1
 leah	2
 leasing	1
 lebel	1
@@ -49576,6 +50055,12 @@ libyennes	1
 libyens	1
 libère	2
 libèrent	1
+libèrera	1
+libèrerai	1
+libèrerait	1
+libèreras	1
+libèrerons	1
+libèreront	1
 libères	1
 libéra	1
 libérable	1
@@ -50342,7 +50827,11 @@ losange	1
 losanges	1
 loser	2
 losers	2
+loseur	1
+loseurs	1
+loseuse	1
 lot	2
+lote	1
 loterie	2
 loteries	1
 loth	1
@@ -50827,10 +51316,17 @@ lâchée	2
 lâchées	1
 lâchés	1
 lèche	2
+lèche-botte	1
 lèche-bottes	1
 lèche-cul	1
+lèche-culs	1
+lèche-vitrine	1
 lèche-vitrines	1
 lèchent	1
+lèchera	1
+lècherai	1
+lècherais	1
+lècheras	1
 lèches	1
 lège	1
 lègue	1
@@ -51368,6 +51864,17 @@ maisonnette	1
 maisonnettes	1
 maisonnée	1
 maisons	2
+maitre	2
+maitres	1
+maitresse	2
+maitresses	1
+maitrisait	1
+maitrise	1
+maitriser	1
+maitrises	1
+maitrisez	1
+maitrisé	1
+maitrisée	1
 maj	1
 majestueuse	1
 majestueusement	1
@@ -51656,6 +52163,7 @@ manage	1
 management	2
 manager	2
 managers	1
+manageur	1
 managua	1
 manant	1
 manants	1
@@ -52042,6 +52550,8 @@ maracaibo	1
 maracas	1
 maracay	1
 marais	2
+marante	1
+marantes	1
 maras	1
 marasme	1
 marasquin	1
@@ -52128,6 +52638,7 @@ marchiez	1
 marchions	1
 marchons	2
 marchâmes	1
+marchè	1
 marchèrent	1
 marché	3
 marchés	2
@@ -52263,6 +52774,7 @@ marinée	1
 marinées	1
 marinés	1
 mario	2
+mariol	1
 mariole	1
 marioles	1
 mariolle	1
@@ -52290,6 +52802,7 @@ marius	2
 marivaudage	1
 marivaux	1
 mariâmes	1
+mariè	1
 marièrent	1
 marié	3
 mariée	3
@@ -52424,8 +52937,10 @@ mars	2
 marseillais	1
 marseillaise	1
 marseille	2
+marshal	2
 marshall	2
 marshalls	1
+marshals	2
 marshmallow	1
 marshmallows	1
 marsouin	1
@@ -53228,6 +53743,7 @@ meringuée	1
 merisier	1
 merisiers	1
 merkel	1
+merl	1
 merlan	1
 merlans	1
 merle	2
@@ -53496,6 +54012,7 @@ micron	1
 microns	1
 micronutriments	1
 micronésie	1
+microorganismes	1
 microphone	1
 microphones	1
 microprocesseur	1
@@ -53633,10 +54150,13 @@ milites	1
 milité	1
 milk-shake	2
 milk-shakes	1
+milkshake	1
+milkshakes	1
 mill	2
 millau	1
 mille	3
 mille-pattes	1
+millefeuille	1
 millepertuis	1
 miller	2
 milles	2
@@ -53802,6 +54322,7 @@ ministères	1
 ministériel	1
 ministérielle	1
 ministérielles	1
+minisérie	1
 minitel	1
 minium	1
 minière	1
@@ -54200,6 +54721,7 @@ moellon	1
 mogadiscio	1
 moghol	1
 moghols	1
+mogol	1
 mohair	1
 mohamed	1
 mohammad	1
@@ -54508,6 +55030,8 @@ montauban	1
 monte	3
 monte-carlo	1
 monte-charge	1
+monte-charges	1
+monte-plat	1
 monte-plats	1
 montel	1
 montent	2
@@ -54906,6 +55430,8 @@ mouchée	1
 moud	1
 moudjahid	1
 moudjahidin	1
+moudjahidine	1
+moudjahidines	1
 moudre	1
 mouds	1
 moue	1
@@ -55182,6 +55708,7 @@ multimédias	1
 multinational	1
 multinationale	1
 multinationales	1
+multiplateforme	1
 multiple	1
 multiples	2
 multiplex	1
@@ -55261,10 +55788,12 @@ murex	1
 murge	1
 murger	1
 murgé	1
+muri	1
 muriatique	1
 muriel	2
 murielle	1
 murin	1
+murir	1
 murmura	1
 murmuraient	1
 murmurais	1
@@ -55662,6 +56191,9 @@ médico-légal	1
 médico-légale	1
 médico-légales	1
 médico-légaux	1
+médicolégal	1
+médicolégale	1
+médicolégales	1
 médina	1
 médine	1
 médiocre	2
@@ -56277,6 +56809,9 @@ naissent	2
 naisses	1
 naissez	1
 naissons	1
+nait	1
+naitra	1
+naitre	1
 naja	1
 nakayama	1
 namib	1
@@ -56392,7 +56927,9 @@ nasale	1
 nasales	1
 nasaux	1
 nasdaq	1
+nase	2
 naseaux	1
+nases	1
 nash	2
 nashi	1
 nashville	2
@@ -56875,6 +57412,7 @@ niger	1
 nigeria	1
 night-club	1
 night-clubs	1
+nightclub	1
 nigérian	1
 nigériane	1
 nigérians	1
@@ -57151,6 +57689,7 @@ nonnette	1
 nonnettes	1
 nono	1
 nonobstant	1
+nonstop	1
 nope	1
 nora	2
 noradrénaline	1
@@ -57512,6 +58051,7 @@ nuque	2
 nuques	1
 nuremberg	1
 nurse	2
+nurserie	1
 nursery	1
 nurses	1
 nursing	1
@@ -58454,6 +58994,7 @@ omphalocèle	1
 oms	1
 omsk	1
 oméga	1
+omégas	1
 on	3
 on-dit	1
 onagre	1
@@ -58680,6 +59221,7 @@ opérable	1
 opéraient	1
 opérais	1
 opérait	1
+opérandi	1
 opérant	1
 opéras	1
 opérateur	2
@@ -58817,6 +59359,7 @@ ordonné	2
 ordonnée	1
 ordonnées	1
 ordonnés	1
+ordos	1
 ordre	3
 ordres	3
 ordure	2
@@ -59185,6 +59728,7 @@ oubliiez	1
 oubliions	1
 oublions	2
 oublis	1
+oubliè	1
 oublièrent	1
 oublié	3
 oubliée	2
@@ -59306,6 +59850,7 @@ ouvrais	1
 ouvrait	2
 ouvrant	2
 ouvre	3
+ouvre-boite	1
 ouvre-bouteille	1
 ouvre-bouteilles	1
 ouvre-boîte	1
@@ -59540,6 +60085,8 @@ paisible	2
 paisiblement	2
 paisibles	1
 paissent	1
+pait	1
+paitre	1
 paix	3
 pakistan	2
 pakistanais	2
@@ -59829,6 +60376,7 @@ papesse	1
 papeterie	1
 papeteries	1
 papetier	1
+papi	2
 papier	3
 papier-monnaie	1
 papiers	3
@@ -59843,6 +60391,7 @@ papillonnes	1
 papillons	2
 papillote	1
 papillotes	1
+papis	1
 papiste	1
 papistes	1
 papotage	1
@@ -59955,6 +60504,9 @@ paraissiez	1
 paraissions	1
 paraissons	1
 parait	2
+paraitra	1
+paraitrait	1
+paraitre	2
 parallaxe	1
 parallèle	2
 parallèlement	1
@@ -60130,13 +60682,17 @@ pardonnées	1
 pardonnés	1
 pardons	1
 pare	1
+pare-balle	1
 pare-balles	2
 pare-boue	1
 pare-brise	2
 pare-brises	1
 pare-chocs	2
 pare-feu	2
+pare-feux	1
 pare-soleil	1
+parebrise	1
+parechoc	1
 pareil	3
 pareille	2
 pareillement	1
@@ -60275,6 +60831,7 @@ parlote	1
 parlotes	1
 parlotte	1
 parlottes	1
+parlè	1
 parlèrent	1
 parlé	3
 parlée	1
@@ -60479,6 +61036,7 @@ partition	2
 partitions	1
 parton	1
 partons	2
+partouse	1
 partout	3
 partouze	1
 partouzer	1
@@ -60575,6 +61133,7 @@ passe-temps	2
 passement	1
 passementerie	1
 passent	2
+passepartout	1
 passeport	2
 passeports	2
 passer	3
@@ -60637,6 +61196,7 @@ passoires	1
 passons	2
 passy	1
 passâmes	1
+passè	1
 passèrent	1
 passé	3
 passée	3
@@ -61244,6 +61804,7 @@ pensions	2
 pensive	1
 pensivement	1
 pensons	2
+pensè	1
 pensèrent	1
 pensé	3
 pensée	2
@@ -61645,6 +62206,7 @@ personnifie	1
 personnifier	1
 personnifié	1
 personnifiée	1
+persos	1
 perspective	2
 perspectives	2
 perspicace	2
@@ -62168,6 +62730,8 @@ pick-ups	1
 pickles	1
 pickpocket	1
 pickpockets	1
+pickup	1
+pickups	1
 picolais	1
 picolait	1
 picolant	1
@@ -62513,6 +63077,7 @@ pique-niques	1
 pique-niqueurs	1
 pique-niquons	1
 pique-niqué	1
+piquenique	1
 piquent	1
 piquer	2
 piquera	1
@@ -62536,6 +63101,8 @@ piquiez	1
 piquons	1
 piquouse	1
 piquouses	1
+piqure	1
+piqures	1
 piqué	2
 piquée	2
 piquées	1
@@ -62568,6 +63135,7 @@ pires	2
 pirogue	1
 pirogues	1
 pirojki	1
+pirojkis	1
 pirouette	1
 pirouettes	1
 pis	2
@@ -62710,10 +63278,13 @@ pizzaïolo	1
 pizzeria	2
 pizzerias	1
 pizzicato	1
+pizzéria	1
 pièce	3
 pièces	3
 piège	3
 piègent	1
+piègera	1
+piègerait	1
 pièges	2
 piètre	2
 piètrement	1
@@ -62952,6 +63523,7 @@ plaisiez	1
 plaisir	3
 plaisirs	2
 plaisons	1
+plait	3
 plan	3
 planaient	1
 planais	1
@@ -63886,6 +64458,7 @@ poncer	1
 ponces	1
 ponceuse	1
 ponceuses	1
+ponch	1
 poncho	1
 ponchos	1
 poncifs	1
@@ -63959,6 +64532,8 @@ pools	1
 pop	2
 pop-corn	2
 pop-up	1
+popcorn	2
+popcorns	1
 pope	2
 popes	1
 poplité	1
@@ -64045,9 +64620,11 @@ portative	1
 portatives	1
 porte	3
 porte-aiguille	1
+porte-avion	1
 porte-avions	2
 porte-bagages	1
 porte-bonheur	2
+porte-bonheurs	1
 porte-bébé	1
 porte-cartes	1
 porte-chapeaux	1
@@ -64057,6 +64634,7 @@ porte-clefs	1
 porte-clés	1
 porte-conteneurs	1
 porte-crayons	1
+porte-document	1
 porte-documents	1
 porte-drapeau	1
 porte-fenêtre	1
@@ -64070,6 +64648,7 @@ porte-monnaie	2
 porte-parapluie	1
 porte-parapluies	1
 porte-parole	2
+porte-paroles	1
 porte-plume	1
 porte-savon	1
 porte-serviette	1
@@ -64081,8 +64660,10 @@ porte-étendard	1
 portefaix	1
 portefeuille	2
 portefeuilles	1
+portefolio	1
 portemanteau	1
 portemanteaux	1
+portemonnaie	1
 portent	2
 porter	3
 portera	2
@@ -64220,6 +64801,11 @@ possiblement	1
 possibles	2
 possède	2
 possèdent	2
+possèdera	1
+possèderai	1
+possèderais	1
+possèderait	1
+possèderont	1
 possèdes	2
 possédaient	1
 possédais	1
@@ -64303,6 +64889,7 @@ postnatale	1
 postons	1
 postopératoire	1
 postopératoires	1
+postpartum	1
 postproduction	1
 posts	1
 postulais	1
@@ -64402,6 +64989,7 @@ pouce	2
 pouces	2
 poucettes	1
 pouchkine	1
+pouding	1
 poudre	2
 poudrer	1
 poudres	1
@@ -64816,6 +65404,7 @@ pressants	1
 presse	3
 presse-agrumes	1
 presse-fruits	1
+presse-papier	1
 presse-papiers	1
 presse-purée	1
 pressens	1
@@ -65149,6 +65738,8 @@ procurés	1
 procyon	1
 procède	2
 procèdent	1
+procèdera	1
+procèderons	1
 procèdes	1
 procès	3
 procès-verbal	1
@@ -65563,6 +66154,7 @@ promèneras	1
 promènerez	1
 promènerons	1
 promènes	1
+prométhium	1
 prométhée	1
 prométhéen	1
 pronation	1
@@ -65855,9 +66447,19 @@ protubérance	1
 protubérances	1
 protubérant	1
 protège	2
+protège-dent	1
 protège-dents	1
 protège-tibias	1
 protègent	2
+protègera	1
+protègerai	1
+protègerais	1
+protègerait	1
+protègeras	1
+protègerez	1
+protègeriez	1
+protègerons	1
+protègeront	1
 protèges	2
 protée	1
 protégea	1
@@ -66249,6 +66851,14 @@ préfixes	1
 préfrontal	1
 préfère	3
 préfèrent	2
+préfèrera	1
+préfèrerai	1
+préfèreraient	1
+préfèrerais	2
+préfèrerait	1
+préfèreriez	1
+préfèrerions	1
+préfèreront	1
 préfères	2
 préféra	1
 préférable	2
@@ -67327,6 +67937,10 @@ pèses	1
 pète	2
 pète-sec	1
 pètent	1
+pètera	1
+pèterai	1
+pèterais	1
+pèterait	1
 pètes	1
 pèze	1
 péage	1
@@ -67381,6 +67995,7 @@ pédicule	1
 pédicure	1
 pédicures	1
 pédieux	1
+pédigrée	1
 pédologique	1
 pédoncule	1
 pédophile	2
@@ -67420,6 +68035,7 @@ pénalisée	1
 pénalisés	1
 pénalité	1
 pénalités	1
+pénalty	1
 pénard	1
 pénates	1
 pénaux	1
@@ -67449,6 +68065,7 @@ pénurie	2
 pénuries	1
 pénètre	2
 pénètrent	1
+pénètrerai	1
 pénètres	1
 pénélope	1
 pénétra	1
@@ -67856,6 +68473,7 @@ quartes	1
 quartet	1
 quartette	1
 quartier	3
+quartier-maitre	1
 quartier-maître	2
 quartiers	2
 quarto	1
@@ -68000,6 +68618,7 @@ quille	1
 quiller	1
 quilles	1
 quimper	1
+quincailler	1
 quincaillerie	2
 quincailleries	1
 quincaillier	1
@@ -68134,6 +68753,7 @@ raban	1
 rabans	1
 rabat	1
 rabat-joie	2
+rabat-joies	1
 rabats	1
 rabatte	1
 rabattent	1
@@ -68528,6 +69148,16 @@ rafles	1
 raflez	1
 raflé	1
 raflés	1
+rafraichi	1
+rafraichir	1
+rafraichira	1
+rafraichis	1
+rafraichissant	1
+rafraichissante	1
+rafraichisse	1
+rafraichissement	1
+rafraichissements	1
+rafraichit	1
 rafraîchi	1
 rafraîchie	1
 rafraîchir	2
@@ -68573,6 +69203,7 @@ ragondins	1
 ragot	1
 ragoter	1
 ragots	2
+ragout	1
 ragoût	2
 ragoûtant	1
 ragoûts	1
@@ -69006,6 +69637,7 @@ rapetisser	1
 rapetisses	1
 rapetissez	1
 rapetissé	1
+rapeur	1
 raph	1
 raphaël	1
 raphaëlle	1
@@ -69171,6 +69803,7 @@ rasant	1
 rasante	1
 rascasse	1
 rase	2
+rase-motte	1
 rase-mottes	1
 rasent	1
 raser	2
@@ -69233,6 +69866,7 @@ rassi	1
 rassie	1
 rassies	1
 rassis	1
+rassoir	1
 rassois	1
 rassoit	1
 rassurait	1
@@ -69909,6 +70543,17 @@ reconnaissez	2
 reconnaissiez	1
 reconnaissions	1
 reconnaissons	1
+reconnait	1
+reconnaitra	1
+reconnaitrai	1
+reconnaitraient	1
+reconnaitrais	1
+reconnaitrait	1
+reconnaitras	1
+reconnaitre	2
+reconnaitrez	1
+reconnaitriez	1
+reconnaitront	1
 reconnaît	2
 reconnaîtra	2
 reconnaîtrai	1
@@ -70556,6 +71201,8 @@ refluer	1
 reflux	1
 reflète	2
 reflètent	1
+reflètera	1
+reflèterait	1
 reflétaient	1
 reflétais	1
 reflétait	1
@@ -71525,6 +72172,9 @@ renaisse	1
 renaissent	1
 renaissez	1
 renaissons	1
+renait	1
+renaitra	1
+renaitre	1
 renan	1
 renard	2
 renarde	1
@@ -71588,6 +72238,7 @@ rencontrez	2
 rencontriez	1
 rencontrions	1
 rencontrons	2
+rencontrè	1
 rencontrèrent	1
 rencontré	3
 rencontrée	2
@@ -71847,6 +72498,7 @@ rentriez	1
 rentrions	1
 rentrons	2
 rentrâmes	1
+rentrè	1
 rentrèrent	1
 rentré	3
 rentrée	2
@@ -72347,6 +72999,8 @@ repues	1
 repus	1
 repère	2
 repèrent	1
+repèrera	1
+repèreront	1
 repères	2
 repérable	1
 repérables	1
@@ -72679,6 +73333,7 @@ restant	2
 restante	1
 restantes	1
 restants	2
+restau	2
 restaurais	1
 restaurait	1
 restaurant	3
@@ -72703,6 +73358,7 @@ restauré	1
 restaurée	1
 restaurées	1
 restaurés	1
+restaus	1
 reste	3
 restent	2
 rester	3
@@ -73323,6 +73979,7 @@ rhinocéros	2
 rhinoplastie	1
 rhinoplasties	1
 rhizome	1
+rho	1
 rhode	1
 rhodes	2
 rhodium	1
@@ -73569,6 +74226,7 @@ ripoux	1
 ripper	1
 ripé	1
 riquiqui	1
+riquiquis	1
 rira	1
 rirai	1
 riraient	1
@@ -73692,6 +74350,7 @@ rn	1
 road-movie	1
 roadster	1
 roast-beef	1
+roastbeef	1
 rob	2
 robe	3
 rober	1
@@ -74475,6 +75134,7 @@ rusée	1
 rusées	1
 rusés	1
 rut	1
+ruta	1
 rutabaga	1
 rutabagas	1
 ruth	2
@@ -74536,11 +75196,28 @@ râtelier	1
 râteliers	1
 règle	3
 règlement	2
+règlementaire	1
+règlementaires	1
+règlementation	1
+règlementations	1
 règlements	2
 règlent	1
+règlera	1
+règlerai	1
+règlerais	1
+règlerait	1
+règleras	1
+règlerez	1
+règlerons	1
+règleront	1
 règles	3
 règne	2
 règnent	1
+règnera	1
+règnerai	1
+règneras	1
+règnerons	1
+règneront	1
 règnes	1
 ré	2
 réa	2
@@ -74688,6 +75365,9 @@ réapparaisse	1
 réapparaissent	1
 réapparaisses	1
 réapparaissez	1
+réapparait	1
+réapparaitra	1
+réapparaitre	1
 réapparaît	1
 réapparaîtra	1
 réapparaîtrait	1
@@ -74969,6 +75649,14 @@ récrés	1
 récup	1
 récupère	2
 récupèrent	1
+récupèrera	1
+récupèrerai	1
+récupèrerais	1
+récupèrerait	1
+récupèreras	1
+récupèrerez	1
+récupèrerons	1
+récupèreront	1
 récupères	2
 récupéra	1
 récupérable	1
@@ -75152,6 +75840,7 @@ réfection	1
 réfectoire	1
 réflecteur	1
 réflecteurs	1
+réflex	1
 réflexe	2
 réflexes	2
 réflexion	2
@@ -75814,6 +76503,11 @@ réputées	1
 réputés	1
 répète	3
 répètent	1
+répètera	1
+répèterai	1
+répèterais	1
+répèteras	1
+répèterez	1
 répètes	2
 répéta	1
 répétaient	1
@@ -76341,6 +77035,8 @@ révolutionner	1
 révolutionnera	1
 révolutionné	1
 révolutions	1
+révolver	1
+révolvers	1
 révoque	1
 révoquer	1
 révoquera	1
@@ -76356,6 +77052,12 @@ révulsé	1
 révulsés	1
 révèle	2
 révèlent	2
+révèlera	1
+révèlerai	1
+révèleraient	1
+révèlerais	1
+révèlerait	1
+révèleront	1
 révèles	1
 révère	1
 révèrent	1
@@ -76685,6 +77387,7 @@ sacristie	1
 sacro-saint	1
 sacro-sainte	1
 sacrum	1
+sacrè	1
 sacré	3
 sacré-cœur	1
 sacrée	2
@@ -77173,6 +77876,7 @@ sanjay	2
 sankara	1
 sans	3
 sans-abri	2
+sans-abris	1
 sans-culotte	1
 sans-cœur	1
 sans-emploi	1
@@ -77182,9 +77886,12 @@ sans-grade	1
 sans-gêne	1
 sans-le-sou	1
 sans-logis	1
+sans-papier	1
 sans-papiers	1
 sans-plomb	1
 sans-souci	1
+sanscrit	1
+sanscrits	1
 sanskrit	1
 sansonnet	1
 santal	1
@@ -77679,6 +78386,8 @@ scanner	2
 scannera	1
 scanners	2
 scannes	1
+scanneur	1
+scanneurs	1
 scannez	1
 scanniez	1
 scannons	1
@@ -77793,6 +78502,7 @@ schéma	2
 schémas	2
 schématique	1
 schématiser	1
+schönberg	1
 sciage	1
 sciais	1
 sciait	1
@@ -78385,6 +79095,8 @@ serpentins	1
 serpents	2
 serpillière	1
 serpillières	1
+serpillère	1
+serpillères	1
 serra	1
 serrage	1
 serrai	1
@@ -78397,6 +79109,7 @@ serre	2
 serre-joints	1
 serre-livres	1
 serre-tête	1
+serre-têtes	1
 serrement	1
 serrent	1
 serrer	2
@@ -78541,6 +79254,7 @@ sexué	1
 sexuée	1
 sexués	1
 sexy	3
+sexys	1
 seyant	1
 seyante	1
 seychelles	1
@@ -78619,6 +79333,7 @@ shit	2
 shiva	2
 shoah	1
 shocking	1
+shogounal	1
 shogun	2
 shogunal	1
 shogunale	1
@@ -78651,6 +79366,7 @@ show	2
 show-biz	1
 show-business	1
 show-room	1
+showbiz	1
 showroom	1
 shows	1
 shrapnel	1
@@ -78689,6 +79405,7 @@ siciliens	1
 sida	2
 siddhartha	1
 side-car	1
+sidecar	1
 sidi	1
 sidney	2
 sidon	1
@@ -79215,6 +79932,8 @@ snack	2
 snack-bar	1
 snacks	1
 sncf	1
+snif	1
+snifer	1
 sniff	1
 sniffaient	1
 sniffais	1
@@ -79252,6 +79971,7 @@ snowboard	1
 snowboards	1
 snowden	1
 soap	1
+soap-opéra	1
 soaps	1
 sobolev	1
 sobre	2
@@ -79294,6 +80014,7 @@ sociopathe	2
 sociopathes	1
 sociopathie	1
 sociopathique	1
+socioéconomique	1
 sociétaire	1
 sociétal	1
 sociétale	1
@@ -79780,6 +80501,7 @@ soubrette	1
 soubrettes	1
 souche	2
 souches	2
+souchong	1
 souci	3
 souciaient	1
 souciais	1
@@ -79972,6 +80694,7 @@ souillés	1
 souis	1
 souk	1
 soul	2
+soula	1
 soulage	2
 soulagea	1
 soulageais	1
@@ -79990,6 +80713,11 @@ soulagé	2
 soulagée	2
 soulagées	1
 soulagés	1
+soulard	1
+soulards	1
+soule	1
+souler	1
+soules	1
 souleva	1
 soulevaient	1
 soulevais	1
@@ -80021,6 +80749,7 @@ soulignons	1
 souligné	1
 soulignée	1
 soulignés	1
+souls	1
 soulève	2
 soulèvement	1
 soulèvements	1
@@ -80033,6 +80762,8 @@ soulèveras	1
 soulèverons	1
 soulèveront	1
 soulèves	1
+soulé	1
+soulée	1
 soumet	1
 soumets	1
 soumettais	1
@@ -80329,6 +81060,7 @@ sous-utilisé	1
 sous-ventrière	1
 sous-verge	1
 sous-verre	1
+sous-verres	1
 sous-vêtement	1
 sous-vêtements	2
 sous-équipés	1
@@ -80412,6 +81144,8 @@ soutireront	1
 soutires	1
 soutiré	1
 soutirée	1
+soutra	1
+soutras	1
 soutènement	1
 souvenaient	1
 souvenais	2
@@ -80527,6 +81261,8 @@ spatio-temporelles	1
 spationaute	1
 spationautes	1
 spatioport	1
+spatiotemporel	1
+spatiotemporelle	1
 spatule	1
 spatules	1
 speakeasy	1
@@ -80857,6 +81593,7 @@ standardistes	1
 standardisé	1
 standardisés	1
 standards	2
+standby	1
 standford	1
 standing	1
 stands	1
@@ -80922,6 +81659,7 @@ statuette	1
 statuettes	1
 statuez	1
 stature	1
+status	1
 statut	2
 statutaire	1
 statuts	1
@@ -81078,6 +81816,7 @@ store	1
 stores	2
 story-board	1
 story-boards	1
+storyboard	1
 stout	1
 stoïcisme	1
 stoïque	1
@@ -81166,6 +81905,11 @@ strip-teaseurs	1
 strip-teaseuse	2
 strip-teaseuses	1
 stripper	1
+striptease	1
+stripteaseur	1
+stripteaseurs	1
+stripteaseuse	1
+stripteaseuses	1
 striures	1
 strix	1
 strié	1
@@ -81532,6 +82276,7 @@ succursale	1
 succursales	1
 succède	1
 succèdent	1
+succèdera	1
 succèdes	1
 succès	3
 succéda	1
@@ -81672,6 +82417,8 @@ suggestive	1
 suggestives	1
 suggère	2
 suggèrent	2
+suggèrerais	1
+suggèrerait	1
 suggères	2
 suggéra	1
 suggéraient	1
@@ -81825,6 +82572,7 @@ superflus	1
 superfétatoire	1
 supergravité	1
 supergéante	1
+superhéros	1
 superintendant	1
 superlatif	1
 superlatifs	1
@@ -82110,6 +82858,7 @@ surconsommation	1
 surcoté	1
 surcouf	1
 surcoût	1
+surcroit	1
 surcroît	1
 surdimensionné	1
 surdimensionnée	1
@@ -82124,6 +82873,7 @@ surdouée	1
 surdoués	1
 sure	2
 sureau	1
+surement	2
 surenchère	1
 surenchères	1
 surenchéri	1
@@ -82147,6 +82897,7 @@ surestimé	1
 surestimée	1
 surestimées	1
 surestimés	1
+sureté	1
 surexcitant	1
 surexcitation	1
 surexcite	1
@@ -82676,6 +83427,8 @@ sweat-shirts	1
 sweater	1
 sweaters	1
 sweats	1
+sweatshirt	1
+sweatshirts	1
 sweepstake	1
 sweepstakes	1
 swift	2
@@ -82870,9 +83623,14 @@ são	1
 sèche	2
 sèche-cheveux	1
 sèche-linge	1
+sèche-linges	1
 sèche-mains	1
 sèchement	1
 sèchent	1
+sèchera	1
+sècherai	1
+sècherais	1
+sècheresse	1
 sèches	2
 sème	2
 sèment	1
@@ -83083,6 +83841,8 @@ sénescence	1
 sénile	2
 séniles	1
 sénilité	1
+sénior	1
+séniors	1
 sénèque	1
 séné	1
 sénéchal	1
@@ -83597,6 +84357,8 @@ tante	3
 tantes	2
 tantine	1
 tantinet	1
+tantouse	1
+tantouses	1
 tantouze	1
 tantouzes	1
 tantra	1
@@ -83771,6 +84533,7 @@ taris	1
 tarissait	1
 tarissent	1
 tarit	1
+tarlouse	1
 tarlouze	1
 tarlouzes	1
 tarmac	1
@@ -83873,6 +84636,7 @@ taurillon	1
 taurillons	1
 taurine	1
 tauromachie	1
+taus	1
 tautologie	1
 taux	2
 taverne	2
@@ -84004,6 +84768,7 @@ teinté	1
 teintée	1
 teintées	1
 teintés	1
+tek	1
 tel	3
 tel-aviv	1
 telefónica	1
@@ -84234,6 +84999,7 @@ terminions	1
 terminologie	1
 terminons	1
 terminus	2
+terminè	1
 terminé	3
 terminée	2
 terminées	2
@@ -84624,6 +85390,7 @@ théâtres	1
 théâtreuse	1
 théâtreux	1
 thêta	1
+thêtas	1
 ti	2
 tia	1
 tian	1
@@ -84647,6 +85414,7 @@ tic-tac	2
 ticket	2
 tickets	2
 tics	1
+tictac	1
 tictaque	1
 tie-break	1
 tien	2
@@ -84932,6 +85700,7 @@ tobin	1
 toboggan	1
 toboggans	1
 toc	2
+tocade	1
 tocante	1
 tocard	1
 tocarde	1
@@ -84985,6 +85754,12 @@ toluène	1
 tolède	1
 tolère	2
 tolèrent	1
+tolèrera	1
+tolèrerai	1
+tolèrerais	1
+tolèrerait	1
+tolèrerons	1
+tolèreront	1
 tolères	1
 tolérable	1
 tolérables	1
@@ -85059,6 +85834,7 @@ tombolas	1
 tombons	1
 tombouctou	1
 tombât	1
+tombè	1
 tombèrent	1
 tombé	3
 tombée	3
@@ -85196,6 +85972,7 @@ torchée	1
 torchés	1
 torcy	1
 tord	2
+tord-boyau	1
 tord-boyaux	1
 tordage	1
 tordaient	1
@@ -85322,6 +86099,7 @@ tory	1
 toréador	1
 toréadors	1
 toréer	1
+toréro	1
 toscan	1
 toscane	1
 toscanes	1
@@ -85475,6 +86253,7 @@ tournantes	1
 tournants	1
 tourne	3
 tourne-disque	1
+tourne-disques	1
 tourneboulé	1
 tourneboulée	1
 tournebroche	1
@@ -85753,8 +86532,31 @@ traient	1
 trail	1
 train	3
 train-train	1
+trainaient	1
+trainais	1
+trainait	1
+trainant	1
+trainards	1
+traine	2
+traineau	1
+trainent	1
+trainer	2
+trainera	1
+trainerai	1
+trainerais	1
+trainerait	1
+traineras	1
+traines	1
+trainez	1
+trainiez	1
 training	1
+trainions	1
+trainons	1
 trains	2
+trainé	1
+trainée	2
+trainées	1
+trainés	1
 traire	1
 trais	1
 trait	2
@@ -85787,6 +86589,10 @@ traitez	2
 traitiez	1
 traitions	1
 traitons	1
+traitre	2
+traitres	1
+traitresse	1
+traitrise	1
 traits	2
 traitèrent	1
 traité	2
@@ -85959,6 +86765,8 @@ transfusé	1
 transfusée	1
 transfère	2
 transfèrent	1
+transfèrera	1
+transfèrerai	1
 transfères	1
 transféra	1
 transférable	1
@@ -86065,6 +86873,7 @@ transmute	1
 transmuter	1
 transmuté	1
 transnational	1
+transparaitre	1
 transparaît	1
 transparaître	1
 transparence	1
@@ -86271,6 +87080,7 @@ travaillées	1
 travaillés	1
 travails	1
 travaux	2
+traveling	1
 travelling	1
 travellings	1
 travelo	1
@@ -86984,6 +87794,7 @@ trousseau	1
 trousseaux	1
 trousser	1
 trousses	2
+troutrou	1
 trouva	2
 trouvable	1
 trouvai	1
@@ -87014,6 +87825,7 @@ trouviez	2
 trouvions	2
 trouvons	2
 trouvâmes	1
+trouvè	1
 trouvère	1
 trouvèrent	1
 trouvé	3
@@ -87160,6 +87972,8 @@ tsarine	1
 tsariste	1
 tsars	1
 tsarévitch	1
+tsigane	1
+tsiganes	1
 tsoin-tsoin	1
 tss	1
 tss-tss	1
@@ -87630,6 +88444,8 @@ téléprésence	1
 télépéage	1
 téléroman	1
 téléromans	1
+téléréalité	1
+téléréalités	1
 télés	2
 téléscripteur	1
 télésiège	1
@@ -87700,6 +88516,8 @@ ténébreuse	1
 ténébreuses	1
 ténébreux	2
 téo	1
+téquila	1
+téquilas	1
 térahertz	1
 téraoctets	1
 tératologie	1
@@ -87816,6 +88634,7 @@ ultérieure	1
 ultérieurement	1
 ultérieures	1
 ultérieurs	1
+ululement	1
 ulysse	2
 umami	1
 umlaut	1
@@ -89143,6 +89962,7 @@ vidant	1
 vide	3
 vide-grenier	1
 vide-greniers	1
+vide-ordure	1
 vide-ordures	1
 vide-poche	1
 vident	1
@@ -89318,6 +90138,8 @@ villosités	1
 villégiature	1
 vilnius	1
 vils	1
+vilénie	1
+vilénies	1
 vim	1
 vin	3
 vina	1
@@ -89544,6 +90366,7 @@ visible	2
 visiblement	2
 visibles	2
 visiez	1
+visigoths	1
 visioconférence	1
 vision	2
 visionnage	1
@@ -89928,6 +90751,7 @@ volute	1
 volutes	1
 volvo	1
 volvulus	1
+volè	1
 volèrent	1
 volé	3
 volée	2
@@ -90041,6 +90865,8 @@ vouons	1
 vous	3
 vous-même	2
 vous-mêmes	2
+voute	1
+vouté	1
 vouvoie	1
 vouvoiement	1
 vouvoies	1
@@ -90236,6 +91062,7 @@ vénusiens	1
 vénusté	1
 vénère	2
 vénèrent	1
+vénèrerai	1
 vénères	1
 vénéneuse	1
 vénéneuses	1
@@ -90325,6 +91152,8 @@ vésinet	1
 vésuve	1
 vétille	1
 vétilles	1
+véto	2
+vétos	1
 vétuste	1
 vétustes	1
 vétusté	1
@@ -90403,8 +91232,10 @@ washington	3
 washingtoniens	1
 wasp	1
 wassim	1
+water	2
 water-polo	1
 waterloo	1
+waterpolo	1
 waterproof	1
 waters	2
 watson	2
@@ -90424,6 +91255,8 @@ weed	1
 weeds	1
 week-end	3
 week-ends	2
+weekend	2
+weekends	1
 wegener	1
 wehrmacht	1
 weimar	1
@@ -90669,6 +91502,8 @@ youssouf	1
 youtube	2
 youyou	1
 youyous	1
+yoyo	1
+yoyos	1
 ypres	1
 ys	1
 yseult	1
@@ -90697,6 +91532,7 @@ yéménite	1
 yéménites	1
 yéti	1
 yétis	1
+yéyé	1
 z	2
 za	1
 zaatar	1
@@ -90911,6 +91747,7 @@ zéros	2
 zézaie	1
 zézaiement	1
 zêta	1
+zêtas	1
 à	3
 à-coup	1
 à-coups	1
@@ -92958,6 +93795,7 @@ zêta	1
 épurée	1
 épurées	1
 épurés	1
+épèle	1
 épée	2
 épées	2
 épéiste	1

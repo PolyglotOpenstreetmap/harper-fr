@@ -13,11 +13,12 @@ Dictionary data — Mozilla Public License 2.0
     data/keepcase.txt
     data/nosuggest.txt
 
-These files are GENERATED from the French spelling dictionary "Classique",
-version 7.7, by Olivier R. and contributors, of the Grammalecte (formerly
+These files are GENERATED from the French spelling dictionary "Toutes
+variantes", version 7.7, by Olivier R. and contributors, of the Grammalecte (formerly
 Dicollecte) project <https://grammalecte.net/>, as distributed in
-LibreOffice/dictionaries <https://github.com/LibreOffice/dictionaries>
-(fr_FR/dictionaries/fr.aff and fr.dic).
+mozilla-l10n/firefox-l10n <https://github.com/mozilla-l10n/firefox-l10n>
+(fr/extensions/spellcheck/hunspell/fr.aff and fr.dic), the French dictionary of
+Firefox.
 
 Main contributors named by its authors: Jean-Luc T., Sylvain P., Laurent Dubois,
 Dominique Pellé, Pierre Poisson, Pierre-Yves, Pierre Choffardet, Leywen, Romain

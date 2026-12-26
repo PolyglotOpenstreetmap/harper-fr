@@ -13,7 +13,8 @@ import build_data  # noqa: E402
 import hunspell_fr  # noqa: E402
 from expand import expand_word, load_affixes, parse_word_list  # noqa: E402
 
-UPSTREAM = os.path.join(HERE, "..", "upstream", "dictionaries", "fr_FR", "dictionaries", "fr")
+UPSTREAM = os.path.join(HERE, "..", "upstream", "firefox-l10n", "fr", "extensions", "spellcheck",
+                        "hunspell", "fr")
 
 AFF = """\
 SET UTF-8
@@ -86,7 +87,9 @@ class CommittedData(unittest.TestCase):
 
     def test_words(self):
         for word in ("homme", "chevaux", "mangeait", "aujourd'hui", "quelqu'un", "œuvre",
-                     "peut-être", "km", "est"):
+                     "peut-être", "km", "est",
+                     # both spellings, of before and after the reform of 1990
+                     "connaître", "connaitre", "août", "aout", "coûts", "couts"):
             self.assertIn(word, self.forms)
 
     def test_elisions_are_no_forms(self):

@@ -8,7 +8,7 @@ C'est une première version, non officielle. Ni Grammalecte ni Harper ne l'ont e
 
 ## Que vérifie le module ?
 
-- **L'orthographe**, avec le dictionnaire « Classique » de Grammalecte, y compris après une apostrophe (*l'homme*,
+- **L'orthographe**, avec le dictionnaire « Toutes variantes » de Grammalecte, y compris après une apostrophe (*l'homme*,
   *jusqu'à*).
 - **Les verbes** : *j'ai manger*, *pour mangé*, *il a du partir*, *tu mange*, *je peut*, *ils mange*, *si j'aurais su*.
 - **Les accords** : *les chat*, *un problèmes*, *tout les jours*.
@@ -25,8 +25,8 @@ phrase correcte.
 
 Deux choix à connaître :
 
-- Le dictionnaire suit l'orthographe d'usage. La plupart des graphies rectifiées de 1990 (*connaitre*, *aout*) sont
-  signalées, de même que les majuscules sans accent (*Etat*).
+- L'orthographe d'usage et les graphies rectifiées de 1990 sont toutes deux acceptées (*connaître* et *connaitre*,
+  *août* et *aout*). Les majuscules sans accent (*Etat*) sont signalées.
 - L'espace devant `;`, `:`, `!` et `?` n'est pas vérifiée, car l'usage varie d'un pays à l'autre.
 
 ## De quoi avez-vous besoin ?

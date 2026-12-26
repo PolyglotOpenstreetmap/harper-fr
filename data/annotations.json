@@ -1,12 +1,12 @@
 {
  "#": [
   "French dictionary data for Harper.",
-  "Derived from the French spelling dictionary \"Classique\" of Grammalecte (Dicollecte), version 7.7",
-  "<https://grammalecte.net/>, by Olivier R. and contributors, as distributed in LibreOffice/dictionaries.",
+  "Derived from the French spelling dictionary \"Toutes variantes\" of Grammalecte (Dicollecte), version 7.7",
+  "<https://grammalecte.net/>, by Olivier R. and contributors, as distributed in mozilla-l10n/firefox-l10n.",
   "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of",
   "the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.",
   "GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.",
-  "Source revision: fe69197 (2026-06-16)"
+  "Source revision: b0ba6841e31a (2026-05-16)"
  ],
  "affixes": {
   "": {
@@ -907,6 +907,11 @@
      "condition": "frais"
     },
     {
+     "remove": "is",
+     "add": "iches",
+     "condition": "frais"
+    },
+    {
      "remove": "",
      "add": "s",
      "condition": "pignouf"
@@ -939,6 +944,11 @@
     {
      "remove": "",
      "add": "ës",
+     "condition": "gu"
+    },
+    {
+     "remove": "u",
+     "add": "ües",
      "condition": "gu"
     }
    ],
@@ -973,6 +983,11 @@
      "condition": "frais"
     },
     {
+     "remove": "is",
+     "add": "iche",
+     "condition": "frais"
+    },
+    {
      "remove": "",
      "add": "e",
      "condition": "pignouf"
@@ -990,6 +1005,11 @@
     {
      "remove": "",
      "add": "ë",
+     "condition": "gu"
+    },
+    {
+     "remove": "u",
+     "add": "üe",
      "condition": "gu"
     }
    ],
@@ -1362,6 +1382,11 @@
     },
     {
      "remove": "avoir",
+     "add": "eussè",
+     "condition": "avoir"
+    },
+    {
+     "remove": "avoir",
      "add": "eusses",
      "condition": "avoir"
     }
@@ -1700,6 +1725,11 @@
     {
      "remove": "être",
      "add": "fussé",
+     "condition": "être"
+    },
+    {
+     "remove": "être",
+     "add": "fussè",
      "condition": "être"
     },
     {
@@ -2072,6 +2102,11 @@
    "kind": "suffix",
    "cross_product": true,
    "replacements": [
+    {
+     "remove": "er",
+     "add": "è",
+     "condition": "er"
+    },
     {
      "remove": "er",
      "add": "es",
@@ -3392,6 +3427,11 @@
    "cross_product": true,
    "replacements": [
     {
+     "remove": "er",
+     "add": "è",
+     "condition": "er"
+    },
+    {
      "remove": "ecer",
      "add": "èces",
      "condition": "ecer"
@@ -4390,9 +4430,219 @@
      "condition": "er"
     },
     {
+     "remove": "ébrer",
+     "add": "èbrerai",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècerai",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècherai",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrerai",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderai",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègerai",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglerai",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnerai",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrerai",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguerai",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlerai",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmerai",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènerai",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperai",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquerai",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrerai",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èserai",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èterai",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrerai",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrerai",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyerai",
+     "condition": "éyer"
+    },
+    {
      "remove": "er",
      "add": "erais",
      "condition": "er"
+    },
+    {
+     "remove": "ébrer",
+     "add": "èbrerais",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècerais",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècherais",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrerais",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderais",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègerais",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglerais",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnerais",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrerais",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguerais",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlerais",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmerais",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènerais",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperais",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquerais",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrerais",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èserais",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èterais",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrerais",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrerais",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyerais",
+     "condition": "éyer"
     },
     {
      "remove": "er",
@@ -4426,6 +4676,11 @@
    "kind": "suffix",
    "cross_product": true,
    "replacements": [
+    {
+     "remove": "er",
+     "add": "è",
+     "condition": "er"
+    },
     {
      "remove": "ébrer",
      "add": "èbres",
@@ -4552,6 +4807,111 @@
      "condition": "er"
     },
     {
+     "remove": "ébrer",
+     "add": "èbreras",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "èceras",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècheras",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècreras",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderas",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègeras",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "ègleras",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègneras",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègreras",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "ègueras",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èleras",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmeras",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "èneras",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperas",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èqueras",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èreras",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èseras",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èteras",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètreras",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvreras",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyeras",
+     "condition": "éyer"
+    },
+    {
      "remove": "er",
      "add": "asses",
      "condition": "[^cg]er"
@@ -4649,9 +5009,219 @@
      "condition": "er"
     },
     {
+     "remove": "ébrer",
+     "add": "èbrerons",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècerons",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècherons",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrerons",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderons",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègerons",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglerons",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnerons",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrerons",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguerons",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlerons",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmerons",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènerons",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperons",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquerons",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrerons",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èserons",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èterons",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrerons",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrerons",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyerons",
+     "condition": "éyer"
+    },
+    {
      "remove": "er",
      "add": "erez",
      "condition": "er"
+    },
+    {
+     "remove": "ébrer",
+     "add": "èbrerez",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècerez",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècherez",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrerez",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderez",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègerez",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglerez",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnerez",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrerez",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguerez",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlerez",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmerez",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènerez",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperez",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquerez",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrerez",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èserez",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èterez",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrerez",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrerez",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyerez",
+     "condition": "éyer"
     },
     {
      "remove": "er",
@@ -4659,9 +5229,219 @@
      "condition": "er"
     },
     {
+     "remove": "ébrer",
+     "add": "èbrerions",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècerions",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècherions",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrerions",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderions",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègerions",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglerions",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnerions",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrerions",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguerions",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlerions",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmerions",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènerions",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperions",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquerions",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrerions",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èserions",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èterions",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrerions",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrerions",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyerions",
+     "condition": "éyer"
+    },
+    {
      "remove": "er",
      "add": "eriez",
      "condition": "er"
+    },
+    {
+     "remove": "ébrer",
+     "add": "èbreriez",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "èceriez",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècheriez",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècreriez",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderiez",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègeriez",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "ègleriez",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègneriez",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègreriez",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "ègueriez",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èleriez",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmeriez",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "èneriez",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperiez",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èqueriez",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èreriez",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èseriez",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èteriez",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètreriez",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvreriez",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyeriez",
+     "condition": "éyer"
     },
     {
      "remove": "er",
@@ -4994,9 +5774,219 @@
      "condition": "er"
     },
     {
+     "remove": "ébrer",
+     "add": "èbrera",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècera",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "èchera",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrera",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èdera",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègera",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglera",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnera",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrera",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguera",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlera",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmera",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènera",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èpera",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquera",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrera",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èsera",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "ètera",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrera",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrera",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyera",
+     "condition": "éyer"
+    },
+    {
      "remove": "er",
      "add": "eront",
      "condition": "er"
+    },
+    {
+     "remove": "ébrer",
+     "add": "èbreront",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "èceront",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècheront",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècreront",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderont",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègeront",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "ègleront",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègneront",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègreront",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "ègueront",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èleront",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmeront",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "èneront",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperont",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èqueront",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èreront",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èseront",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èteront",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètreront",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvreront",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyeront",
+     "condition": "éyer"
     },
     {
      "remove": "er",
@@ -5004,9 +5994,219 @@
      "condition": "er"
     },
     {
+     "remove": "ébrer",
+     "add": "èbrerait",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "ècerait",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècherait",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècrerait",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderait",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègerait",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "èglerait",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègnerait",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègrerait",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "èguerait",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èlerait",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmerait",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "ènerait",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperait",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èquerait",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èrerait",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èserait",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èterait",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètrerait",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvrerait",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyerait",
+     "condition": "éyer"
+    },
+    {
      "remove": "er",
      "add": "eraient",
      "condition": "er"
+    },
+    {
+     "remove": "ébrer",
+     "add": "èbreraient",
+     "condition": "ébrer"
+    },
+    {
+     "remove": "écer",
+     "add": "èceraient",
+     "condition": "écer"
+    },
+    {
+     "remove": "écher",
+     "add": "ècheraient",
+     "condition": "écher"
+    },
+    {
+     "remove": "écrer",
+     "add": "ècreraient",
+     "condition": "écrer"
+    },
+    {
+     "remove": "éder",
+     "add": "èderaient",
+     "condition": "éder"
+    },
+    {
+     "remove": "éger",
+     "add": "ègeraient",
+     "condition": "éger"
+    },
+    {
+     "remove": "égler",
+     "add": "ègleraient",
+     "condition": "égler"
+    },
+    {
+     "remove": "égner",
+     "add": "ègneraient",
+     "condition": "égner"
+    },
+    {
+     "remove": "égrer",
+     "add": "ègreraient",
+     "condition": "égrer"
+    },
+    {
+     "remove": "éguer",
+     "add": "ègueraient",
+     "condition": "éguer"
+    },
+    {
+     "remove": "éler",
+     "add": "èleraient",
+     "condition": "éler"
+    },
+    {
+     "remove": "émer",
+     "add": "èmeraient",
+     "condition": "émer"
+    },
+    {
+     "remove": "éner",
+     "add": "èneraient",
+     "condition": "éner"
+    },
+    {
+     "remove": "éper",
+     "add": "èperaient",
+     "condition": "éper"
+    },
+    {
+     "remove": "équer",
+     "add": "èqueraient",
+     "condition": "équer"
+    },
+    {
+     "remove": "érer",
+     "add": "èreraient",
+     "condition": "érer"
+    },
+    {
+     "remove": "éser",
+     "add": "èseraient",
+     "condition": "éser"
+    },
+    {
+     "remove": "éter",
+     "add": "èteraient",
+     "condition": "éter"
+    },
+    {
+     "remove": "étrer",
+     "add": "ètreraient",
+     "condition": "étrer"
+    },
+    {
+     "remove": "évrer",
+     "add": "èvreraient",
+     "condition": "évrer"
+    },
+    {
+     "remove": "éyer",
+     "add": "èyeraient",
+     "condition": "éyer"
     },
     {
      "remove": "er",
@@ -5110,6 +6310,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "ète",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "elle",
      "condition": "ppeler"
@@ -5121,7 +6326,17 @@
     },
     {
      "remove": "eler",
+     "add": "èle",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elle",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èle",
      "condition": "épeler"
     },
     {
@@ -5145,6 +6360,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "èterai",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "ellerai",
      "condition": "ppeler"
@@ -5156,7 +6376,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlerai",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellerai",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlerai",
      "condition": "épeler"
     },
     {
@@ -5167,6 +6397,11 @@
     {
      "remove": "eter",
      "add": "etterais",
+     "condition": "[^j]eter"
+    },
+    {
+     "remove": "eter",
+     "add": "èterais",
      "condition": "[^j]eter"
     },
     {
@@ -5181,7 +6416,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlerais",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellerais",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlerais",
      "condition": "épeler"
     },
     {
@@ -5207,6 +6452,11 @@
    "cross_product": true,
    "replacements": [
     {
+     "remove": "er",
+     "add": "è",
+     "condition": "er"
+    },
+    {
      "remove": "eter",
      "add": "ettes",
      "condition": "jeter"
@@ -5214,6 +6464,11 @@
     {
      "remove": "eter",
      "add": "ettes",
+     "condition": "[^j]eter"
+    },
+    {
+     "remove": "eter",
+     "add": "ètes",
      "condition": "[^j]eter"
     },
     {
@@ -5228,7 +6483,17 @@
     },
     {
      "remove": "eler",
+     "add": "èles",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elles",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èles",
      "condition": "épeler"
     },
     {
@@ -5247,6 +6512,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "èteras",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "elleras",
      "condition": "ppeler"
@@ -5258,7 +6528,17 @@
     },
     {
      "remove": "eler",
+     "add": "èleras",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elleras",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èleras",
      "condition": "épeler"
     },
     {
@@ -5324,6 +6604,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "èterons",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "ellerons",
      "condition": "ppeler"
@@ -5335,7 +6620,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlerons",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellerons",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlerons",
      "condition": "épeler"
     },
     {
@@ -5349,6 +6644,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "èterez",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "ellerez",
      "condition": "ppeler"
@@ -5360,7 +6660,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlerez",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellerez",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlerez",
      "condition": "épeler"
     },
     {
@@ -5371,6 +6681,11 @@
     {
      "remove": "eter",
      "add": "etterions",
+     "condition": "[^j]eter"
+    },
+    {
+     "remove": "eter",
+     "add": "èterions",
      "condition": "[^j]eter"
     },
     {
@@ -5385,7 +6700,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlerions",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellerions",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlerions",
      "condition": "épeler"
     },
     {
@@ -5396,6 +6721,11 @@
     {
      "remove": "eter",
      "add": "etteriez",
+     "condition": "[^j]eter"
+    },
+    {
+     "remove": "eter",
+     "add": "èteriez",
      "condition": "[^j]eter"
     },
     {
@@ -5410,7 +6740,17 @@
     },
     {
      "remove": "eler",
+     "add": "èleriez",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elleriez",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èleriez",
      "condition": "épeler"
     },
     {
@@ -5434,6 +6774,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "ète",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "elle",
      "condition": "ppeler"
@@ -5445,7 +6790,17 @@
     },
     {
      "remove": "eler",
+     "add": "èle",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elle",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èle",
      "condition": "épeler"
     },
     {
@@ -5484,6 +6839,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "ètent",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "ellent",
      "condition": "ppeler"
@@ -5495,7 +6855,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlent",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellent",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlent",
      "condition": "épeler"
     },
     {
@@ -5529,6 +6899,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "ètera",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "ellera",
      "condition": "ppeler"
@@ -5540,7 +6915,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlera",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellera",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlera",
      "condition": "épeler"
     },
     {
@@ -5554,6 +6939,11 @@
      "condition": "[^j]eter"
     },
     {
+     "remove": "eter",
+     "add": "èteront",
+     "condition": "[^j]eter"
+    },
+    {
      "remove": "eler",
      "add": "elleront",
      "condition": "ppeler"
@@ -5565,7 +6955,17 @@
     },
     {
      "remove": "eler",
+     "add": "èleront",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elleront",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èleront",
      "condition": "épeler"
     },
     {
@@ -5576,6 +6976,11 @@
     {
      "remove": "eter",
      "add": "etterait",
+     "condition": "[^j]eter"
+    },
+    {
+     "remove": "eter",
+     "add": "èterait",
      "condition": "[^j]eter"
     },
     {
@@ -5590,7 +6995,17 @@
     },
     {
      "remove": "eler",
+     "add": "èlerait",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "ellerait",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èlerait",
      "condition": "épeler"
     },
     {
@@ -5601,6 +7016,11 @@
     {
      "remove": "eter",
      "add": "etteraient",
+     "condition": "[^j]eter"
+    },
+    {
+     "remove": "eter",
+     "add": "èteraient",
      "condition": "[^j]eter"
     },
     {
@@ -5615,7 +7035,17 @@
     },
     {
      "remove": "eler",
+     "add": "èleraient",
+     "condition": "[^p].eler"
+    },
+    {
+     "remove": "eler",
      "add": "elleraient",
+     "condition": "épeler"
+    },
+    {
+     "remove": "eler",
+     "add": "èleraient",
      "condition": "épeler"
     },
     {
@@ -7153,6 +8583,11 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèle",
+     "condition": "èneler"
+    },
+    {
      "remove": "neler",
      "add": "nelais",
      "condition": "neler"
@@ -7168,9 +8603,19 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèlerai",
+     "condition": "èneler"
+    },
+    {
      "remove": "éneler",
      "add": "énellerais",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèlerais",
+     "condition": "èneler"
     },
     {
      "remove": "neler",
@@ -7200,6 +8645,11 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèles",
+     "condition": "èneler"
+    },
+    {
      "remove": "neler",
      "add": "nelas",
      "condition": "neler"
@@ -7208,6 +8658,11 @@
      "remove": "éneler",
      "add": "énelleras",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèleras",
+     "condition": "èneler"
     },
     {
      "remove": "neler",
@@ -7267,9 +8722,19 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèlerons",
+     "condition": "èneler"
+    },
+    {
      "remove": "éneler",
      "add": "énellerez",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèlerez",
+     "condition": "èneler"
     },
     {
      "remove": "éneler",
@@ -7277,9 +8742,19 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèlerions",
+     "condition": "èneler"
+    },
+    {
      "remove": "éneler",
      "add": "énelleriez",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèleriez",
+     "condition": "èneler"
     },
     {
      "remove": "neler",
@@ -7295,6 +8770,11 @@
      "remove": "éneler",
      "add": "énelle",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèle",
+     "condition": "èneler"
     },
     {
      "remove": "neler",
@@ -7327,6 +8807,11 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèlent",
+     "condition": "èneler"
+    },
+    {
      "remove": "neler",
      "add": "nelait",
      "condition": "neler"
@@ -7352,9 +8837,19 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèlera",
+     "condition": "èneler"
+    },
+    {
      "remove": "éneler",
      "add": "énelleront",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèleront",
+     "condition": "èneler"
     },
     {
      "remove": "éneler",
@@ -7362,9 +8857,19 @@
      "condition": "éneler"
     },
     {
+     "remove": "èneler",
+     "add": "énèlerait",
+     "condition": "èneler"
+    },
+    {
      "remove": "éneler",
      "add": "énelleraient",
      "condition": "éneler"
+    },
+    {
+     "remove": "èneler",
+     "add": "énèleraient",
+     "condition": "èneler"
     },
     {
      "remove": "neler",
@@ -7480,6 +8985,11 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèle",
+     "condition": "èteler"
+    },
+    {
      "remove": "teler",
      "add": "telais",
      "condition": "teler"
@@ -7495,9 +9005,19 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèlerai",
+     "condition": "èteler"
+    },
+    {
      "remove": "ételer",
      "add": "étellerais",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèlerais",
+     "condition": "èteler"
     },
     {
      "remove": "teler",
@@ -7527,6 +9047,11 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèles",
+     "condition": "èteler"
+    },
+    {
      "remove": "teler",
      "add": "telas",
      "condition": "teler"
@@ -7535,6 +9060,11 @@
      "remove": "ételer",
      "add": "ételleras",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèleras",
+     "condition": "èteler"
     },
     {
      "remove": "teler",
@@ -7594,9 +9124,19 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèlerons",
+     "condition": "èteler"
+    },
+    {
      "remove": "ételer",
      "add": "étellerez",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèlerez",
+     "condition": "èteler"
     },
     {
      "remove": "ételer",
@@ -7604,9 +9144,19 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèlerions",
+     "condition": "èteler"
+    },
+    {
      "remove": "ételer",
      "add": "ételleriez",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèleriez",
+     "condition": "èteler"
     },
     {
      "remove": "teler",
@@ -7622,6 +9172,11 @@
      "remove": "ételer",
      "add": "ételle",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèle",
+     "condition": "èteler"
     },
     {
      "remove": "teler",
@@ -7654,6 +9209,11 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèlent",
+     "condition": "èteler"
+    },
+    {
      "remove": "teler",
      "add": "telait",
      "condition": "teler"
@@ -7679,9 +9239,19 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèlera",
+     "condition": "èteler"
+    },
+    {
      "remove": "ételer",
      "add": "ételleront",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèleront",
+     "condition": "èteler"
     },
     {
      "remove": "ételer",
@@ -7689,9 +9259,19 @@
      "condition": "ételer"
     },
     {
+     "remove": "èteler",
+     "add": "étèlerait",
+     "condition": "èteler"
+    },
+    {
      "remove": "ételer",
      "add": "ételleraient",
      "condition": "ételer"
+    },
+    {
+     "remove": "èteler",
+     "add": "étèleraient",
+     "condition": "èteler"
     },
     {
      "remove": "teler",
@@ -15834,6 +17414,11 @@
     },
     {
      "remove": "ésir",
+     "add": "it",
+     "condition": "gésir"
+    },
+    {
+     "remove": "ésir",
      "add": "isent",
      "condition": "gésir"
     },
@@ -16584,12 +18169,22 @@
     },
     {
      "remove": "ouvoir",
+     "add": "uissè",
+     "condition": "pouvoir"
+    },
+    {
+     "remove": "ouvoir",
      "add": "uissent",
      "condition": "pouvoir"
     },
     {
      "remove": "ouvoir",
      "add": "ussé",
+     "condition": "pouvoir"
+    },
+    {
+     "remove": "ouvoir",
+     "add": "ussè",
      "condition": "pouvoir"
     },
     {
@@ -16926,6 +18521,11 @@
     },
     {
      "remove": "ouloir",
+     "add": "euillè",
+     "condition": "vouloir"
+    },
+    {
+     "remove": "ouloir",
      "add": "euillent",
      "condition": "vouloir"
     },
@@ -17140,6 +18740,11 @@
     {
      "remove": "evoir",
      "add": "û",
+     "condition": "redevoir"
+    },
+    {
+     "remove": "evoir",
+     "add": "u",
      "condition": "redevoir"
     },
     {
@@ -17406,6 +19011,11 @@
     {
      "remove": "evoir",
      "add": "ussé",
+     "condition": "devoir"
+    },
+    {
+     "remove": "evoir",
+     "add": "ussè",
      "condition": "devoir"
     },
     {
@@ -18642,6 +20252,11 @@
     {
      "remove": "ouvoir",
      "add": "û",
+     "condition": "mouvoir"
+    },
+    {
+     "remove": "ouvoir",
+     "add": "u",
      "condition": "mouvoir"
     }
    ],
@@ -20339,9 +21954,19 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseyant",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssoyant",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyant",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20374,6 +21999,21 @@
      "remove": "sseoir",
      "add": "ssises",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssis",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssise",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssises",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20403,6 +22043,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssieds",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssois",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "sseyais",
      "condition": "seoir"
@@ -20413,9 +22063,24 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseyais",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyais",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssis",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssis",
+     "condition": "soir"
     },
     {
      "remove": "sseoir",
@@ -20428,6 +22093,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiérai",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoirai",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssiérais",
      "condition": "seoir"
@@ -20436,6 +22111,16 @@
      "remove": "sseoir",
      "add": "ssoirais",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiérais",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoirais",
+     "condition": "soir"
     },
     {
      "remove": "sseoir",
@@ -20448,9 +22133,24 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseye",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoie",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssisse",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssisse",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20490,6 +22190,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssied",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyent",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoit",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoient",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "sseyait",
      "condition": "seoir"
@@ -20510,6 +22230,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseyait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyaient",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyaient",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssit",
      "condition": "seoir"
@@ -20518,6 +22258,16 @@
      "remove": "sseoir",
      "add": "ssirent",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssit",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssirent",
+     "condition": "soir"
     },
     {
      "remove": "sseoir",
@@ -20540,6 +22290,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiéra",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiéront",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoira",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoiront",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssiérait",
      "condition": "seoir"
@@ -20560,6 +22330,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiérait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiéraient",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoirait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoiraient",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssît",
      "condition": "seoir"
@@ -20568,6 +22358,16 @@
      "remove": "sseoir",
      "add": "ssissent",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssît",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssissent",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20607,6 +22407,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseyons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyez",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyez",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "sseyions",
      "condition": "seoir"
@@ -20627,6 +22447,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseyions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyiez",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyiez",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssîmes",
      "condition": "seoir"
@@ -20635,6 +22475,16 @@
      "remove": "sseoir",
      "add": "ssîtes",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssîmes",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssîtes",
+     "condition": "soir"
     },
     {
      "remove": "sseoir",
@@ -20657,6 +22507,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiérons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiérez",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoirons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoirez",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssiérions",
      "condition": "seoir"
@@ -20677,6 +22547,26 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiérions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiériez",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoirions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoiriez",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssissions",
      "condition": "seoir"
@@ -20685,6 +22575,16 @@
      "remove": "sseoir",
      "add": "ssissiez",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssissions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssissiez",
+     "condition": "soir"
     },
     {
      "remove": "sseoir",
@@ -20715,6 +22615,36 @@
      "remove": "sseoir",
      "add": "ssoyez",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssieds",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyez",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssois",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoyez",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20742,6 +22672,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiéras",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoiras",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "sseyes",
      "condition": "seoir"
@@ -20752,9 +22692,24 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "sseyes",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssoies",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssisses",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssisses",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20799,6 +22754,11 @@
      "remove": "urseoir",
      "add": "ursoyant",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyant",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20831,6 +22791,21 @@
      "remove": "urseoir",
      "add": "ursises",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursis",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursise",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursises",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20855,9 +22830,19 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursois",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursoyais",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyais",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -20865,9 +22850,19 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursis",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "urseoirai",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoirai",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -20875,14 +22870,29 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoirais",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursoie",
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoie",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursisse",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursisse",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20912,6 +22922,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoit",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoient",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursoyait",
      "condition": "seoir"
@@ -20920,6 +22940,16 @@
      "remove": "urseoir",
      "add": "ursoyaient",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyaient",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -20932,6 +22962,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursit",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursirent",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "urseoira",
      "condition": "seoir"
@@ -20940,6 +22980,16 @@
      "remove": "urseoir",
      "add": "urseoiront",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoira",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoiront",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -20952,6 +23002,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoirait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoiraient",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursît",
      "condition": "seoir"
@@ -20960,6 +23020,16 @@
      "remove": "urseoir",
      "add": "ursissent",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursît",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursissent",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -20989,6 +23059,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoyons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyez",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursoyions",
      "condition": "seoir"
@@ -20997,6 +23077,16 @@
      "remove": "urseoir",
      "add": "ursoyiez",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyiez",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -21009,6 +23099,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursîmes",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursîtes",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "urseoirons",
      "condition": "seoir"
@@ -21017,6 +23117,16 @@
      "remove": "urseoir",
      "add": "urseoirez",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoirons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoirez",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -21029,6 +23139,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoirions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoiriez",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursissions",
      "condition": "seoir"
@@ -21037,6 +23157,16 @@
      "remove": "urseoir",
      "add": "ursissiez",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursissions",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursissiez",
+     "condition": "soir"
     },
     {
      "remove": "urseoir",
@@ -21052,6 +23182,21 @@
      "remove": "urseoir",
      "add": "ursoyez",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursois",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyons",
+     "condition": "soir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursoyez",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -21074,14 +23219,29 @@
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoiras",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursoies",
      "condition": "seoir"
     },
     {
+     "remove": "ursoir",
+     "add": "ursoies",
+     "condition": "soir"
+    },
+    {
      "remove": "urseoir",
      "add": "ursisses",
      "condition": "seoir"
+    },
+    {
+     "remove": "ursoir",
+     "add": "ursisses",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -21340,6 +23500,11 @@
      "remove": "sseoir",
      "add": "sséant",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sséant",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -21369,6 +23534,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssied",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiéent",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "sseyait",
      "condition": "seoir"
@@ -21377,6 +23552,16 @@
      "remove": "sseoir",
      "add": "sseyaient",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "sseyaient",
+     "condition": "soir"
     },
     {
      "remove": "sseoir",
@@ -21389,6 +23574,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiéra",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiéront",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssiérait",
      "condition": "seoir"
@@ -21399,6 +23594,16 @@
      "condition": "seoir"
     },
     {
+     "remove": "ssoir",
+     "add": "ssiérait",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiéraient",
+     "condition": "soir"
+    },
+    {
      "remove": "sseoir",
      "add": "ssiée",
      "condition": "seoir"
@@ -21407,6 +23612,16 @@
      "remove": "sseoir",
      "add": "ssiéent",
      "condition": "seoir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiée",
+     "condition": "soir"
+    },
+    {
+     "remove": "ssoir",
+     "add": "ssiéent",
+     "condition": "soir"
     }
    ],
    "target": [
@@ -25093,6 +27308,11 @@
     },
     {
      "remove": "tre",
+     "add": "ts",
+     "condition": "embatre"
+    },
+    {
+     "remove": "tre",
      "add": "tons",
      "condition": "tre"
     },
@@ -28291,6 +30511,11 @@
     },
     {
      "remove": "aire",
+     "add": "ait",
+     "condition": "plaire"
+    },
+    {
+     "remove": "aire",
      "add": "aisent",
      "condition": "aire"
     },
@@ -29173,6 +31398,11 @@
      "remove": "aître",
      "add": "aissant",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissant",
+     "condition": "aitre"
     }
    ],
    "target": [
@@ -29197,14 +31427,29 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "aissais",
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "aissais",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "us",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "us",
+     "condition": "aitre"
     },
     {
      "remove": "tre",
@@ -29222,9 +31467,19 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "aisse",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "usse",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "usse",
+     "condition": "aitre"
     }
    ],
    "target": [
@@ -29254,6 +31509,16 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "ait",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissent",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "aissait",
      "condition": "aître"
@@ -29264,6 +31529,16 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "aissait",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissaient",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "ut",
      "condition": "aître"
@@ -29272,6 +31547,16 @@
      "remove": "aître",
      "add": "urent",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ut",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "urent",
+     "condition": "aitre"
     },
     {
      "remove": "tre",
@@ -29302,6 +31587,16 @@
      "remove": "aître",
      "add": "ussent",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ût",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ussent",
+     "condition": "aitre"
     }
    ],
    "target": [
@@ -29331,6 +31626,16 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "aissions",
      "condition": "aître"
@@ -29341,6 +31646,16 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "aissions",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissiez",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "ûmes",
      "condition": "aître"
@@ -29349,6 +31664,16 @@
      "remove": "aître",
      "add": "ûtes",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ûmes",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ûtes",
+     "condition": "aitre"
     },
     {
      "remove": "tre",
@@ -29381,6 +31706,16 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "ussions",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ussiez",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "ais",
      "condition": "paraître"
@@ -29409,6 +31744,36 @@
      "remove": "aître",
      "add": "aissez",
      "condition": "connaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "paraitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "connaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "paraitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "connaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "paraitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "connaitre"
     }
    ],
    "target": [
@@ -29436,9 +31801,19 @@
      "condition": "aître"
     },
     {
+     "remove": "aitre",
+     "add": "aisses",
+     "condition": "aitre"
+    },
+    {
      "remove": "aître",
      "add": "usses",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "usses",
+     "condition": "aitre"
     }
    ],
    "target": [
@@ -29483,6 +31858,11 @@
      "remove": "aître",
      "add": "aissant",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissant",
+     "condition": "naitre"
     }
    ],
    "target": [
@@ -29520,6 +31900,26 @@
      "remove": "aître",
      "add": "ées",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "é",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "és",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ée",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ées",
+     "condition": "naitre"
     }
    ],
    "target": [
@@ -29544,14 +31944,29 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aissais",
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aissais",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aquis",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquis",
+     "condition": "naitre"
     },
     {
      "remove": "tre",
@@ -29569,9 +31984,19 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aisse",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aquisse",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquisse",
+     "condition": "naitre"
     }
    ],
    "target": [
@@ -29601,6 +32026,16 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "ait",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissent",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aissait",
      "condition": "naître"
@@ -29611,6 +32046,16 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aissait",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissaient",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aquit",
      "condition": "naître"
@@ -29619,6 +32064,16 @@
      "remove": "aître",
      "add": "aquirent",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquit",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquirent",
+     "condition": "naitre"
     },
     {
      "remove": "tre",
@@ -29649,6 +32104,16 @@
      "remove": "aître",
      "add": "aquissent",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquît",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquissent",
+     "condition": "naitre"
     }
    ],
    "target": [
@@ -29678,6 +32143,16 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aissions",
      "condition": "naître"
@@ -29688,6 +32163,16 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aissions",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissiez",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aquîmes",
      "condition": "naître"
@@ -29696,6 +32181,16 @@
      "remove": "aître",
      "add": "aquîtes",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquîmes",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquîtes",
+     "condition": "naitre"
     },
     {
      "remove": "tre",
@@ -29728,6 +32223,16 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aquissions",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquissiez",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "ais",
      "condition": "naître"
@@ -29741,6 +32246,21 @@
      "remove": "aître",
      "add": "aissez",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "naitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "naitre"
     }
    ],
    "target": [
@@ -29768,9 +32288,19 @@
      "condition": "naître"
     },
     {
+     "remove": "aitre",
+     "add": "aisses",
+     "condition": "naitre"
+    },
+    {
      "remove": "aître",
      "add": "aquisses",
      "condition": "naître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aquisses",
+     "condition": "naitre"
     }
    ],
    "target": [
@@ -29815,6 +32345,11 @@
      "remove": "aître",
      "add": "aissant",
      "condition": "paître"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissant",
+     "condition": "paitre"
     }
    ],
    "target": [
@@ -29852,6 +32387,26 @@
      "remove": "aître",
      "add": "ues",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "u",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "us",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ue",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ues",
+     "condition": "repaitre"
     }
    ],
    "target": [
@@ -29876,14 +32431,29 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "aissais",
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "aissais",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "us",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "us",
+     "condition": "repaitre"
     },
     {
      "remove": "tre",
@@ -29901,9 +32471,19 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "aisse",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "usse",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "usse",
+     "condition": "repaitre"
     }
    ],
    "target": [
@@ -29933,6 +32513,16 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "ait",
+     "condition": "paitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissent",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "aissait",
      "condition": "paître"
@@ -29943,6 +32533,16 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "aissait",
+     "condition": "paitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissaient",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "ut",
      "condition": "repaître"
@@ -29951,6 +32551,16 @@
      "remove": "aître",
      "add": "urent",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ut",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "urent",
+     "condition": "repaitre"
     },
     {
      "remove": "tre",
@@ -29981,6 +32591,16 @@
      "remove": "aître",
      "add": "ussent",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ût",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ussent",
+     "condition": "repaitre"
     }
    ],
    "target": [
@@ -30010,6 +32630,16 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "paitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "aissions",
      "condition": "paître"
@@ -30020,6 +32650,16 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "aissions",
+     "condition": "paitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissiez",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "ûmes",
      "condition": "repaître"
@@ -30028,6 +32668,16 @@
      "remove": "aître",
      "add": "ûtes",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ûmes",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ûtes",
+     "condition": "repaitre"
     },
     {
      "remove": "tre",
@@ -30060,6 +32710,16 @@
      "condition": "repaître"
     },
     {
+     "remove": "aitre",
+     "add": "ussions",
+     "condition": "repaitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ussiez",
+     "condition": "repaitre"
+    },
+    {
      "remove": "aître",
      "add": "ais",
      "condition": "paître"
@@ -30073,6 +32733,21 @@
      "remove": "aître",
      "add": "aissez",
      "condition": "paître"
+    },
+    {
+     "remove": "aitre",
+     "add": "ais",
+     "condition": "paitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissons",
+     "condition": "paitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "aissez",
+     "condition": "paitre"
     }
    ],
    "target": [
@@ -30100,9 +32775,19 @@
      "condition": "paître"
     },
     {
+     "remove": "aitre",
+     "add": "aisses",
+     "condition": "paitre"
+    },
+    {
      "remove": "aître",
      "add": "usses",
      "condition": "repaître"
+    },
+    {
+     "remove": "aitre",
+     "add": "usses",
+     "condition": "repaitre"
     }
    ],
    "target": [
@@ -30147,6 +32832,11 @@
      "remove": "roître",
      "add": "roissant",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissant",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30204,6 +32894,26 @@
      "remove": "roître",
      "add": "rues",
      "condition": "décroître"
+    },
+    {
+     "remove": "roitre",
+     "add": "ru",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rus",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rue",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rues",
+     "condition": ".croitre"
     }
    ],
    "target": [
@@ -30228,14 +32938,29 @@
      "condition": ".croître"
     },
     {
+     "remove": "roitre",
+     "add": "rois",
+     "condition": ".croitre"
+    },
+    {
      "remove": "roître",
      "add": "roissais",
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roissais",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rus",
      "condition": ".croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rus",
+     "condition": ".croitre"
     },
     {
      "remove": "tre",
@@ -30253,9 +32978,19 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roisse",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "russe",
      "condition": ".croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "russe",
+     "condition": ".croitre"
     }
    ],
    "target": [
@@ -30285,6 +33020,16 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roit",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissent",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "roissait",
      "condition": "croître"
@@ -30295,6 +33040,16 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roissait",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissaient",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rut",
      "condition": ".croître"
@@ -30303,6 +33058,16 @@
      "remove": "roître",
      "add": "rurent",
      "condition": ".croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rut",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rurent",
+     "condition": ".croitre"
     },
     {
      "remove": "tre",
@@ -30333,6 +33098,16 @@
      "remove": "roître",
      "add": "russent",
      "condition": ".croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rût",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "russent",
+     "condition": ".croitre"
     }
    ],
    "target": [
@@ -30362,6 +33137,16 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roissons",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissez",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "roissions",
      "condition": "croître"
@@ -30372,6 +33157,16 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roissions",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissiez",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rûmes",
      "condition": "croître"
@@ -30380,6 +33175,16 @@
      "remove": "roître",
      "add": "rûtes",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûmes",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûtes",
+     "condition": "croitre"
     },
     {
      "remove": "tre",
@@ -30412,6 +33217,16 @@
      "condition": ".croître"
     },
     {
+     "remove": "roitre",
+     "add": "russions",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "russiez",
+     "condition": ".croitre"
+    },
+    {
      "remove": "roître",
      "add": "rois",
      "condition": ".croître"
@@ -30425,6 +33240,21 @@
      "remove": "roître",
      "add": "roissez",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rois",
+     "condition": ".croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissons",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "roissez",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30452,9 +33282,19 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roisses",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "russes",
      "condition": ".croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "russes",
+     "condition": ".croitre"
     }
    ],
    "target": [
@@ -30492,6 +33332,26 @@
      "remove": "roître",
      "add": "rûes",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rû",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûs",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûe",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûes",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30516,14 +33376,29 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roîs",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rûs",
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "rûs",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rûsse",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûsse",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30548,6 +33423,11 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "roît",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rût",
      "condition": "croître"
@@ -30558,9 +33438,24 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "rût",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûrent",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "rûssent",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûssent",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30583,6 +33478,11 @@
      "remove": "roître",
      "add": "rûsses",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûsses",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30612,9 +33512,24 @@
      "condition": "croître"
     },
     {
+     "remove": "roitre",
+     "add": "rûssions",
+     "condition": "croitre"
+    },
+    {
+     "remove": "roitre",
+     "add": "rûssiez",
+     "condition": "croitre"
+    },
+    {
      "remove": "roître",
      "add": "roîs",
      "condition": "croître"
+    },
+    {
+     "remove": "roitre",
+     "add": "roîs",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30657,6 +33572,11 @@
      "remove": "croître",
      "add": "croissant",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissant",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30694,6 +33614,26 @@
      "remove": "croître",
      "add": "crues",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "cru",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crus",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crue",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crues",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30718,14 +33658,29 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "crois",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "croissais",
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croissais",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "crus",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crus",
+     "condition": "croitre"
     },
     {
      "remove": "tre",
@@ -30743,9 +33698,19 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croisse",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "crusse",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crusse",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30775,6 +33740,16 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croit",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissent",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "croissait",
      "condition": "croître"
@@ -30785,6 +33760,16 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croissait",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissaient",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "crut",
      "condition": "croître"
@@ -30793,6 +33778,16 @@
      "remove": "croître",
      "add": "crurent",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crut",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crurent",
+     "condition": "croitre"
     },
     {
      "remove": "tre",
@@ -30823,6 +33818,16 @@
      "remove": "croître",
      "add": "crussent",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crût",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crussent",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30852,6 +33857,16 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croissons",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissez",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "croissions",
      "condition": "croître"
@@ -30862,6 +33877,16 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croissions",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissiez",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "crûmes",
      "condition": "croître"
@@ -30870,6 +33895,16 @@
      "remove": "croître",
      "add": "crûtes",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crûmes",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crûtes",
+     "condition": "croitre"
     },
     {
      "remove": "tre",
@@ -30902,6 +33937,16 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "crussions",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "crussiez",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "crois",
      "condition": "croître"
@@ -30915,6 +33960,21 @@
      "remove": "croître",
      "add": "croissez",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crois",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissons",
+     "condition": "croitre"
+    },
+    {
+     "remove": "croitre",
+     "add": "croissez",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -30942,9 +34002,19 @@
      "condition": "croître"
     },
     {
+     "remove": "croitre",
+     "add": "croisses",
+     "condition": "croitre"
+    },
+    {
      "remove": "croître",
      "add": "crusses",
      "condition": "croître"
+    },
+    {
+     "remove": "croitre",
+     "add": "crusses",
+     "condition": "croitre"
     }
    ],
    "target": [
@@ -39823,6 +42893,26 @@
      "remove": "aître",
      "add": "ues",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "u",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "us",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ue",
+     "condition": "aitre"
+    },
+    {
+     "remove": "aitre",
+     "add": "ues",
+     "condition": "aitre"
     }
    ],
    "target": [
@@ -39880,6 +42970,11 @@
      "remove": "aître",
      "add": "u",
      "condition": "aître"
+    },
+    {
+     "remove": "aitre",
+     "add": "u",
+     "condition": "aitre"
     }
    ],
    "target": [

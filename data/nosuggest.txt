@@ -1,10 +1,10 @@
 # French dictionary data for Harper.
-# Derived from the French spelling dictionary "Classique" of Grammalecte (Dicollecte), version 7.7
-# <https://grammalecte.net/>, by Olivier R. and contributors, as distributed in LibreOffice/dictionaries.
+# Derived from the French spelling dictionary "Toutes variantes" of Grammalecte (Dicollecte), version 7.7
+# <https://grammalecte.net/>, by Olivier R. and contributors, as distributed in mozilla-l10n/firefox-l10n.
 # This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of
 # the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
 # GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.
-# Source revision: fe69197 (2026-06-16)
+# Source revision: b0ba6841e31a (2026-05-16)
 1er
 1ers
 1re
