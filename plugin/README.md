@@ -45,9 +45,9 @@ many mistakes the rules miss: they cover a few common ones.
 Known false alarms: *vous avez déjeuner et dîner inclus* (infinitives that are nouns), and a
 question placed first: *S'il voudrait venir, je ne sais pas*.
 
-The spell check flags about 13,800 words there, 11,120 different ones. hunspell rejects all of
+The spell check flags about 13,700 words there, 11,040 different ones. hunspell rejects all of
 those too, except `R&B`, `L'Onu`, `l'Onu` and `l'Arn`. 87 % have a capital, mostly names; many of
-the rest are foreign words, spellings of 1990 (*connaitre*) and *oe* for *œ* (*coeur*).
+the rest are foreign words and *oe* for *œ* (*coeur*).
 
 ## Building
 
@@ -63,11 +63,12 @@ just release-files # dist/harper-fr.wasm and its sha256
 read in place. A pack is used only if it was baked from exactly these data and this code;
 otherwise the dictionary is expanded at first use.
 
-Measured on 26 December 2026 with `harper-plugin-host`: the module is 30.0 MB (13.1 MB
+Measured on 26 December 2026 with `harper-plugin-host`: the module is 30.8 MB (13.6 MB
 compressed). The first load compiles it in about 4 s; loading it from the cache after that takes
 about 25 ms, the first check 35 ms and a short sentence after that less than 1 ms.
 
-To release: set `version` in `Cargo.toml` and push a tag `plugin-v` + that version.
+To release: set `version` in `Cargo.toml`, then push a tag `plugin-v` + that version or publish a
+release with that tag on GitHub. The release workflow adds the files.
 
 ## Known differences from hunspell
 
